@@ -1,0 +1,46 @@
+name: Media langsung
+on:
+  workflow_dispatch:
+    inputs:
+      sasaran:
+        description: Arsitektur prosesor
+        type: choice
+        options: [amd64, arm64]
+permissions:
+  contents: read
+jobs:
+  media:
+    runs-on: ${{ inputs.sasaran == 'arm64' && 'ubuntu-24.04-arm' || 'ubuntu-24.04' }}
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test perkakas/uji.mjs
+      - run: node perkakas/rakit.mjs
+      - name: Kompilasi di Debian 13
+        run: |
+          mkdir keluaran
+          docker run --rm --privileged -v "$PWD/mesin:/mesin" -v "$PWD/media:/media:ro" -v "$PWD/keluaran:/keluaran" debian:trixie bash /media/bangun.sh
+      - name: Uji boot di QEMU
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends qemu-system-x86 qemu-system-arm qemu-efi-aarch64 python3-pil
+          sudo python3 media/boot.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: laporan-${{ inputs.sasaran }}
+          path: |
+            keluaran/*.png
+            keluaran/*.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: media-${{ inputs.sasaran }}
+          path: |
+            keluaran/*.iso
+            keluaran/*.deb
+            keluaran/*.tsv
+          compression-level: 0
+          retention-days: 5
