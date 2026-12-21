@@ -65,4 +65,5 @@ sunting('components/Dock.jsx',[
 sunting('components/Window.jsx',[
  ['TITLE_H = 40','TITLE_H = 44'],['#ff5f57','#ec775f'],['#febc2e','#e9b65d'],['#28c840','#52b99e'],['borderRadius: size / 2, direction','borderRadius: size * 0.32, direction']
 ])
-execFileSync(process.execPath,['tools/build-theme.mjs','artemis','app-host','theme-host','sysapps'],{cwd:'mesin',stdio:'inherit'})
+const { denganIdentitas } = await import('./bahasa.mjs')
+denganIdentitas(()=>execFileSync(process.execPath,['tools/build-theme.mjs','artemis','app-host','theme-host','sysapps'],{cwd:'mesin',stdio:'inherit'}))

@@ -1,6 +1,7 @@
 """Uji boot media dengan QEMU tanpa cakram tulis."""
 import os
 import platform
+import sys
 import subprocess
 import time
 from pathlib import Path
@@ -15,18 +16,25 @@ perintah = (["qemu-system-aarch64", "-machine", "virt", "-cpu", "max",
              "-drive", f"file={citra},format=raw,if=none,id=iso,readonly=on",
              "-device", "usb-storage,drive=iso"] if arm else
             ["qemu-system-x86_64", "-vga", "virtio", "-cdrom", str(citra), "-boot", "d"])
+cakram = "--cakram" in sys.argv
+if cakram:
+    jalur_cakram = next(folder.glob("*.vmdk"))
+    perintah = ["qemu-system-x86_64", "-vga", "virtio", "-drive", f"file={jalur_cakram},format=vmdk,snapshot=on"]
 if os.access("/dev/kvm", os.W_OK):
-    perintah += ["-accel", "kvm", "-cpu", "host"]
+    if arm:
+        perintah[perintah.index("max")] = "host"
+    perintah += ["-accel", "kvm"]
 perintah += ["-m", "2500", "-smp", "2", "-display", "none", "-monitor", "stdio",
              "-nic", "none", "-no-reboot", "-serial", "file:keluaran/serial.log"]
-with open(folder / "qemu.log", "w") as catatan:
+awalan = "ova-" if cakram else ""
+with open(folder / (awalan+"qemu.log"), "w") as catatan:
     proses = subprocess.Popen(perintah, stdin=subprocess.PIPE, stdout=catatan, stderr=catatan, text=True)
     try:
         for urutan in range(1, 17):
             time.sleep(12)
             if proses.poll() is not None:
                 raise RuntimeError("QEMU berhenti")
-            jalur = folder / f"layar-{urutan}.ppm"
+            jalur = folder / f"{awalan}layar-{urutan}.ppm"
             print("screendump", jalur, file=proses.stdin, flush=True)
             time.sleep(1)
             if not jalur.exists():
@@ -39,7 +47,7 @@ with open(folder / "qemu.log", "w") as catatan:
                 terang = sum(r > 225 and g > 175 and b < 220 for r, g, b in contoh.getdata())
                 print(urutan, layar.size, hijau, terang, flush=True)
                 if hijau > 1500 and terang > 35:
-                    layar.save(folder / "desktop.png")
+                    layar.save(folder / (awalan+"desktop.png"))
                     break
         else:
             raise RuntimeError("Desktop belum terdeteksi")

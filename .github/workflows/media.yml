@@ -5,12 +5,12 @@ on:
       sasaran:
         description: Arsitektur prosesor
         type: choice
-        options: [amd64, arm64]
+        options: [amd64, arm64, pi5]
 permissions:
   contents: read
 jobs:
   media:
-    runs-on: ${{ inputs.sasaran == 'arm64' && 'ubuntu-24.04-arm' || 'ubuntu-24.04' }}
+    runs-on: ${{ inputs.sasaran != 'amd64' && 'ubuntu-24.04-arm' || 'ubuntu-24.04' }}
     timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
@@ -22,12 +22,17 @@ jobs:
       - name: Kompilasi di Debian 13
         run: |
           mkdir keluaran
-          docker run --rm --privileged -v "$PWD/mesin:/mesin" -v "$PWD/media:/media:ro" -v "$PWD/keluaran:/keluaran" debian:trixie bash /media/bangun.sh
+          docker run --rm --privileged -e SASARAN=${{ inputs.sasaran }} -v "$PWD/LICENSE:/lisensi:ro" -v "$PWD/mesin:/mesin" -v "$PWD/media:/media:ro" -v "$PWD/keluaran:/keluaran" debian:trixie bash /media/bangun.sh
       - name: Uji boot di QEMU
+        if: inputs.sasaran != 'pi5'
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends qemu-system-x86 qemu-system-arm qemu-efi-aarch64 python3-pil
+          sudo apt-get install -y --no-install-recommends qemu-system-x86 qemu-system-arm qemu-efi-aarch64 python3-pil qemu-utils
           sudo python3 media/boot.py
+          if [ "${{ inputs.sasaran }}" = amd64 ]; then
+            sudo python3 media/ova.py
+            sudo python3 media/boot.py --cakram
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -40,6 +45,8 @@ jobs:
           name: media-${{ inputs.sasaran }}
           path: |
             keluaran/*.iso
+            keluaran/*.ova
+            keluaran/*.img.xz
             keluaran/*.deb
             keluaran/*.tsv
           compression-level: 0

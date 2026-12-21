@@ -13,14 +13,14 @@ esac
 apt-get update -qq
 apt-get install -y --no-install-recommends build-essential pkg-config libxkbcommon-dev libwayland-dev libwayland-bin wayland-protocols libcrypt-dev libxcb1-dev ca-certificates debootstrap squashfs-tools xorriso grub-common $grub mtools dosfstools python3 xz-utils
 cd /mesin
-make -s -C server -j3 build/lord-server
+make -s -C server SESSIOND=0 -j3 build/lord-server
 versi=0.2.0~beta1
 tujuan=/paket/usr/lib/artemisos
 mkdir -p "$tujuan"/{themes,bin} /paket/DEBIAN /paket/usr/share/doc/artemisos
 strip -o "$tujuan/bin/lord-server" server/build/lord-server
 cp -r assets code-manifest.json code-manifest.d "$tujuan/"
 cp -r themes/artemis "$tujuan/themes/"
-cp LICENSE /paket/usr/share/doc/artemisos/copyright
+cp /lisensi /paket/usr/share/doc/artemisos/copyright
 cp THIRD_PARTY.md /paket/usr/share/doc/artemisos/
 for nama in react react-reconciler scheduler; do
   cp "node_modules/$nama/LICENSE" "/paket/usr/share/doc/artemisos/$nama.txt"
@@ -44,7 +44,7 @@ cp "/keluaran/$paket" /sistem/tmp/desktop.deb
 chroot /sistem bash -ec "
 echo 'deb https://deb.debian.org/debian trixie main' >/etc/apt/sources.list
 apt-get update -qq
-apt-get install --no-install-recommends -y systemd-sysv dbus-user-session udev /tmp/desktop.deb live-boot linux-image-$arsitektur initramfs-tools fonts-dejavu-core xwayland iproute2 ca-certificates
+apt-get install --no-install-recommends -y systemd-sysv dbus-user-session udev /tmp/desktop.deb live-boot live-boot-initramfs-tools busybox zstd linux-image-$arsitektur initramfs-tools fonts-dejavu-core xwayland iproute2 ca-certificates
 useradd -m -s /bin/bash pengguna
 passwd -l root
 update-initramfs -u -k all
@@ -79,8 +79,12 @@ RestartSec=3
 [Install]
 WantedBy=multi-user.target
 EOF
-systemctl --root=/sistem mask getty@tty1.service
-systemctl --root=/sistem enable artemis.service
+chroot /sistem systemctl mask getty@tty1.service
+chroot /sistem systemctl enable artemis.service
+if [ "${SASARAN:-}" = pi5 ]; then
+  bash /media/pi.sh
+  exit 0
+fi
 mkdir -p /citra/{live,boot/grub}
 cp /sistem/boot/vmlinuz-* /citra/live/linux
 cp /sistem/boot/initrd.img-* /citra/live/initrd
