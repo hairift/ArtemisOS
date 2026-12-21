@@ -1,0 +1,33 @@
+name: Pratinjau Linux
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  rakit:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node perkakas/rakit.mjs
+      - name: Kompilasi dan uji paket dalam Debian
+        run: |
+          docker run --rm -v "$PWD:/proyek" -w /proyek debian:trixie bash -ec '
+            export DEBIAN_FRONTEND=noninteractive
+            apt-get update -qq
+            apt-get install -y --no-install-recommends build-essential pkg-config libxkbcommon-dev libwayland-dev libwayland-bin wayland-protocols libcrypt-dev libxcb1-dev python3 python3-pil python3-tk xkb-data xvfb xauth
+            make -s -C mesin/server SESSIOND=0 -j3 build/lord-server-test
+            bash perkakas/paket.sh
+            cd hasil
+            sha256sum -c SHA256SUMS-pratinjau
+            tar -xzf *.tar.gz -C /tmp
+            cd /tmp/ArtemisOS-0.2.0-beta-linux-amd64
+            runuser -u nobody -- xvfb-run -a python3 perkakas/pratinjau.py --jendela --uji
+          '
+      - name: Simpan paket teruji di draf
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh release view v0.2.0-beta --json isDraft -q .isDraft)" = true
+          gh release upload v0.2.0-beta hasil/*.tar.gz hasil/SHA256SUMS-pratinjau

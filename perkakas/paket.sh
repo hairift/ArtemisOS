@@ -1,14 +1,14 @@
 #!/bin/bash
 # Jalankan dari akar proyek setelah kompilasi Linux.
 set -euo pipefail
-nama=ArtemisOS-0.1.0-beta-linux-amd64
+nama=ArtemisOS-0.2.0-beta-linux-amd64
 [ "$(uname -m)" = x86_64 ]
 mkdir -p hasil
 ruang=$(mktemp -d)
 trap 'rm -rf -- "$ruang"' EXIT
 tujuan="$ruang/$nama"
 mkdir -p "$tujuan/mesin/"{server/build,themes,pemberitahuan}
-cp -r README.md PANDUAN.md LISENSI.md LICENSE panduan perkakas artemis "$tujuan/"
+cp -r README.md MEDIA.md PANDUAN.md LISENSI.md LICENSE panduan perkakas artemis "$tujuan/"
 (
   cd mesin
   mkdir -p "$tujuan/mesin/tools"
@@ -22,4 +22,4 @@ cp -r README.md PANDUAN.md LISENSI.md LICENSE panduan perkakas artemis "$tujuan/
   done
 )
 tar -C "$ruang" -czf "hasil/$nama.tar.gz" "$nama"
-(cd hasil && sha256sum "$nama.tar.gz" > SHA256SUMS)
+(cd hasil && sha256sum "$nama.tar.gz" > SHA256SUMS-pratinjau)

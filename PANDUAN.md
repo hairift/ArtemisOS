@@ -9,7 +9,7 @@ sudo apt update
 sudo apt install python3 python3-pil python3-tk libwayland-client0 libwayland-server0 libxkbcommon0 xkb-data
 ```
 
-Ikuti [petunjuk unduhan](README.md) untuk memakai paket siap uji. Hentikan proses jika pemeriksaan SHA256SUMS gagal. Nilai SHA-256 membantu mendeteksi kerusakan unduhan. Rilis beta ini belum memiliki tanda tangan digital.
+Ikuti [petunjuk unduhan](README.md) untuk memakai paket siap uji. Hentikan proses jika pemeriksaan SHA256SUMS-pratinjau gagal. Nilai SHA-256 membantu mendeteksi kerusakan unduhan. Rilis beta ini belum memiliki tanda tangan digital.
 
 ## Merakit dari repositori
 
@@ -50,7 +50,7 @@ bash perkakas/paket.sh
 
 Rangkaian regresi menjalankan 20 kelompok uji mesin, antara lain penataan jendela, bahasa, tanggal, peluncur, bilah menu dan latar. Di Windows, pemuat modul mengubah jalur absolut menjadi URL berkas agar Node dapat membacanya.
 
-Paket dan SHA256SUMS akan berada di `hasil`. Untuk membuat ulang aset, pasang `sharp` dengan `npm install --no-save --package-lock=false sharp`, kemudian jalankan `node perkakas/senja.cjs` dan `node perkakas/ikon.cjs` dari akar proyek. Rakit ulang setelah mengganti aset.
+Paket dan SHA256SUMS-pratinjau akan berada di `hasil`. Untuk membuat ulang aset, pasang `sharp` dengan `npm install --no-save --package-lock=false sharp`, kemudian jalankan `node perkakas/senja.cjs` dan `node perkakas/ikon.cjs` dari akar proyek. Rakit ulang setelah mengganti aset.
 
 ## Pemecahan masalah
 
