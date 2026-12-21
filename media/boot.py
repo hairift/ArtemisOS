@@ -30,7 +30,7 @@ awalan = "ova-" if cakram else ""
 with open(folder / (awalan+"qemu.log"), "w") as catatan:
     proses = subprocess.Popen(perintah, stdin=subprocess.PIPE, stdout=catatan, stderr=catatan, text=True)
     try:
-        for urutan in range(1, 17):
+        for urutan in range(1, 33 if arm else 10):
             time.sleep(12)
             if proses.poll() is not None:
                 raise RuntimeError("QEMU berhenti")

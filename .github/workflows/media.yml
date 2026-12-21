@@ -29,6 +29,11 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends qemu-system-x86 qemu-system-arm qemu-efi-aarch64 python3-pil qemu-utils
           sudo python3 media/boot.py
+      - name: Uji cakram mesin virtual
+        id: cakram
+        if: inputs.sasaran == 'amd64'
+        continue-on-error: true
+        run: |
           if [ "${{ inputs.sasaran }}" = amd64 ]; then
             sudo python3 media/ova.py
             sudo python3 media/boot.py --cakram
@@ -51,3 +56,6 @@ jobs:
             keluaran/*.tsv
           compression-level: 0
           retention-days: 5
+      - name: Periksa hasil mesin virtual
+        if: steps.cakram.outcome == 'failure'
+        run: exit 1

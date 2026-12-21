@@ -44,10 +44,17 @@ export function denganIdentitas(rakit) {
     .replace('<LordOSWordmark size={typeScale.largeTitle} crown={false} />','<Text style={{fontFamily:"brand",fontSize:typeScale.largeTitle,fontWeight:700,color:t.text}}>ArtemisOS</Text>')
     .replace('const ver = lordosVersion(info);','const ver = { version: "0.2.0", channel: "beta", build: "LordOS " + lordosVersion(info).version };')
   if (!pengganti.includes('>ArtemisOS</Text>')) throw Error('Struktur halaman Tentang berubah')
+  // Media uji membuka desktop langsung. Alur akun pertama tetap milik mesin.
+  const pembuka='mesin/sdk/livestart.js'
+  const asal=baca(pembuka)
+  const langsung=asal.replace(/^  return hasApp\('installer'\).*?;/m,"  return null;")
+  if (asal===langsung) throw Error('Konfigurasi pembuka sesi berubah')
   try {
+    writeFileSync(pembuka,langsung)
     writeFileSync(jalur,pengganti)
     rakit()
   } finally {
+    writeFileSync(pembuka,asal)
     writeFileSync(jalur,sumber)
   }
 }
