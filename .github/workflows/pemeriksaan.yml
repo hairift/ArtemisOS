@@ -11,6 +11,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: node perkakas/inventaris.mjs
       - run: node --test perkakas/uji.mjs
       - run: node perkakas/rakit.mjs
       - run: node mesin/tools/code-manifest.mjs --check

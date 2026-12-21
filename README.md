@@ -14,6 +14,24 @@ ArtemisOS adalah desktop Linux berbahasa Indonesia yang dikembangkan dari [LordO
 
 Kode kompositor tersedia langsung di [mesin/server/src/main.c](mesin/server/src/main.c). Buka [Makefile](mesin/server/Makefile) untuk melihat target kompilasinya. Sumber lain mencakup [aplikasi desktop](mesin/apps), [mesin antarmuka](mesin/runtime), [penulis citra dalam Rust](mesin/desktop/imager/core/src) dan [tema ArtemisOS](artemis). Lihat [panduan kompilasi](PANDUAN.md) untuk membangun dari satu klona.
 
+<details>
+<summary>Isi direktori mesin pada versi 0.2.1-beta</summary>
+
+Direktori ini memuat 10.926 berkas termasuk pengujian, aset, pustaka dan dokumentasi. Jalankan `node perkakas/inventaris.mjs` untuk menghitung ulang dari indeks Git.
+
+| Jenis berkas | Jumlah | Contoh |
+| --- | ---: | --- |
+| C | 1.327 | [Kompositor](mesin/server/src/main.c) |
+| Header C dan C++ | 743 | [Pengelolaan fon](mesin/server/src/ui/fonts.h) |
+| JavaScript, JSX dan MJS | 1.745 | [Maskot Nara](mesin/sdk/mascot.js) |
+| Shell | 296 | [Perakitan media hulu](mesin/tools/iso/build.sh) |
+| Python | 89 | [Perkakas](mesin/tools) |
+| Rust | 9 | [Inti penulis citra](mesin/desktop/imager/core/src/lib.rs) |
+| C++ | 1 | [Penskalaan gambar](mesin/server/src/upscale/upsgpu.cpp) |
+| Go | 1 | [Pengujian pendamping](mesin/server/tests/companion/probe/main.go) |
+
+</details>
+
 ## Memilih cara mencoba
 
 [Unduh rilis beta](https://github.com/hairift/ArtemisOS/releases) · [Panduan media](MEDIA.md) · [Kompilasi dan pengujian](PANDUAN.md) · [Lisensi](LISENSI.md)
@@ -72,10 +90,10 @@ Buka **Bantuan** di bilah menu. Ada 46 artikel tentang penggunaan desktop, aplik
 
 | Media | Pemeriksaan |
 | --- | --- |
-| [ISO AMD64 dan OVA](https://github.com/hairift/ArtemisOS/actions/runs/50814148689) | Boot ISO dan cakram VMDK di QEMU hingga [desktop](panduan/langsung.png). Isi VMDK dibandingkan dengan ISO. |
-| [ISO ARM64](https://github.com/hairift/ArtemisOS/actions/runs/50814140015) | Boot UEFI hingga [desktop ARM64](panduan/arm64.png) di QEMU. |
-| [Raspberry Pi 5](https://github.com/hairift/ArtemisOS/actions/runs/50812576116) | Pemeriksaan berkas awal, partisi, FAT dan ext4. Belum diuji di papan fisik. |
-| [Pratinjau Linux](https://github.com/hairift/ArtemisOS/actions/runs/50814609494) | Ekstraksi, pemeriksaan SHA-256 dan pembukaan jendela uji di Debian 13. |
+| [ISO AMD64 dan OVA](https://github.com/hairift/ArtemisOS/actions/runs/50817613204) | Boot ISO dan cakram VMDK di QEMU hingga [desktop](panduan/langsung.png). Isi VMDK dibandingkan dengan ISO. |
+| [ISO ARM64](https://github.com/hairift/ArtemisOS/actions/runs/50817605270) | Boot UEFI hingga [desktop ARM64](panduan/arm64.png) di QEMU. |
+| [Raspberry Pi 5](https://github.com/hairift/ArtemisOS/actions/runs/50817620682) | Pemeriksaan berkas awal, partisi, FAT dan ext4. Belum diuji di papan fisik. |
+| [Pratinjau Linux](https://github.com/hairift/ArtemisOS/actions/runs/50817629220) | Ekstraksi, pemeriksaan SHA-256 dan pembukaan jendela uji di Debian 13. |
 
 ## Cakupan rilis
 
