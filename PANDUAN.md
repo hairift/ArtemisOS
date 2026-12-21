@@ -40,12 +40,15 @@ Perintah perakitan pertama mengambil revisi mesin yang ditetapkan di `perkakas/r
 Jalankan dari akar klona setelah perakitan. Perintah tangkapan layar memakai profil sementara tanpa pembesaran ikon. Ia merekam layar 1600 × 900, mengeklik Mulai lalu membuka Berkas. Periksa gambar secara visual karena posisi ikon dapat berubah mengikuti aplikasi sistem.
 
 ```bash
-node --test perkakas/uji.mjs
+node --test perkakas/uji.mjs perkakas/hasil-uji.mjs
+node perkakas/regresi.mjs
 node mesin/tools/code-manifest.mjs --check
 HASIL=/tmp/artemis-gambar python3 perkakas/pratinjau.py
 python3 perkakas/pratinjau.py --jendela --uji
 bash perkakas/paket.sh
 ```
+
+Rangkaian regresi menjalankan 20 kelompok uji mesin, antara lain penataan jendela, bahasa, tanggal, peluncur, bilah menu dan latar. Di Windows, pemuat modul mengubah jalur absolut menjadi URL berkas agar Node dapat membacanya.
 
 Paket dan SHA256SUMS akan berada di `hasil`. Untuk membuat ulang aset, pasang `sharp` dengan `npm install --no-save --package-lock=false sharp`, kemudian jalankan `node perkakas/senja.cjs` dan `node perkakas/ikon.cjs` dari akar proyek. Rakit ulang setelah mengganti aset.
 

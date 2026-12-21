@@ -1,0 +1,24 @@
+name: Pemeriksaan desktop
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  periksa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test perkakas/uji.mjs
+      - run: node perkakas/rakit.mjs
+      - run: node mesin/tools/code-manifest.mjs --check
+      - run: node perkakas/regresi.mjs
+      - run: node --test perkakas/hasil-uji.mjs
+      - name: Periksa sintaks perkakas
+        run: |
+          bash -n media/bangun.sh
+          bash -n media/pi.sh
+          bash -n perkakas/paket.sh
+          python3 -m py_compile media/*.py perkakas/*.py
