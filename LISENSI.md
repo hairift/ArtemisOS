@@ -14,3 +14,15 @@ Perakitan menggunakan [revisi 1d47636](https://github.com/lordbasex/LordOS/tree/
 | Model segmentasi Google | Apache 2.0, lihat `mesin/third_party/studio-models` |
 
 [Rincian komponen hulu](https://github.com/lordbasex/LordOS/blob/1d476365ceaf2d8669acfa57d9c282992cebc2e0/THIRD_PARTY.md) juga disertakan sebagai `mesin/THIRD_PARTY.md` dalam paket. Setiap dependensi tetap mengikuti lisensinya sendiri. Paket pratinjau menggunakan kernel Linux yang sudah terpasang di komputer.
+
+## Media Debian
+
+Setiap paket di ISO, OVA atau citra papan tunggal tetap memiliki lisensinya sendiri. Periksa berkas copyright pada /usr/share/doc masing-masing paket di media. Rilis menyertakan inventaris TSV dengan empat kolom berurutan berupa paket biner, versi biner, paket sumber dan versi sumber.
+
+Untuk menemukan sumber versi yang tepat, cari nama paket sumber pada [arsip Debian](https://snapshot.debian.org/) dan pilih versi yang tertera pada kolom terakhir. Jika indeks sumber versi itu masih aktif, gunakan perintah berikut dari direktori kosong dengan mengganti nama dan versi sesuai TSV.
+
+```bash
+apt-get source 'nama-paket-sumber=versi-sumber'
+```
+
+Paket khusus Raspberry Pi berasal dari [arsip Raspberry Pi](https://archive.raspberrypi.com/debian/). Rujuk kode dan konfigurasi perakitan dalam [direktori media](media) untuk perubahan ArtemisOS. Untuk melaporkan sumber yang sulit ditemukan, sertakan nama media, versi, nama paket dan versi sumber pada [pelacak proyek](https://github.com/hairift/ArtemisOS/issues).

@@ -30,7 +30,7 @@ uji('Semua ikon Pendar ada, unik, dan berukuran 256 piksel',()=>{
   }
 })
 uji('Tautan lokal dokumentasi tersedia',()=>{
-  for(const nama of ['README.md','PANDUAN.md','LISENSI.md']){
+  for(const nama of ['README.md','PANDUAN.md','LISENSI.md','MEDIA.md']){
     for(const [,tautan] of readFileSync(nama,'utf8').matchAll(/\]\(([^)]+)\)/g)){
       if(!tautan.startsWith('https:'))periksa.ok(existsSync(tautan),tautan)
     }
