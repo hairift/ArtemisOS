@@ -1,7 +1,7 @@
 <p align="center"><img src="panduan/logo.svg" width="108" alt="Lambang ArtemisOS"></p>
 <h1 align="center">ArtemisOS</h1>
 <p align="center">
-  <a href="https://github.com/hairift/ArtemisOS/releases/tag/v0.2.0-beta"><img alt="Versi 0.2.0 beta" src="https://img.shields.io/badge/versi-0.2.0--beta-15635f"></a>
+  <a href="https://github.com/hairift/ArtemisOS/releases/tag/v0.2.1-beta"><img alt="Versi 0.2.1 beta" src="https://img.shields.io/badge/versi-0.2.1--beta-15635f"></a>
   <img alt="Linux AMD64 dan ARM64" src="https://img.shields.io/badge/Linux-amd64%20%7C%20arm64-233d43">
   <a href="LICENSE"><img alt="Lisensi MIT" src="https://img.shields.io/badge/lisensi-MIT-b66a35"></a>
 </p>
@@ -29,8 +29,8 @@ Gunakan Linux AMD64 dengan glibc 2.41 atau lebih baru, Python 3, Tk, Pillow, X11
 
 ```bash
 sha256sum -c SHA256SUMS-pratinjau
-tar -xzf ArtemisOS-0.2.0-beta-linux-amd64.tar.gz
-cd ArtemisOS-0.2.0-beta-linux-amd64
+tar -xzf ArtemisOS-0.2.1-beta-linux-amd64.tar.gz
+cd ArtemisOS-0.2.1-beta-linux-amd64
 python3 perkakas/pratinjau.py --jendela
 ```
 
@@ -44,6 +44,17 @@ python3 perkakas/pratinjau.py --jendela
 - Ikon Pendar memakai garis gading dengan dasar berwarna. Plus Jakarta Sans digunakan untuk angka waktu dan menu, Inter untuk teks antarmuka, serta JetBrains Mono untuk terminal.
 
 ![Pengelola Berkas dari sesi uji ArtemisOS](panduan/berkas.png)
+
+## Kenalan dengan Nara
+
+<p align="center">
+  <img src="mesin/assets/mascot/nara-sapa.png" width="150" alt="Nara menyapa">
+  <img src="mesin/assets/mascot/nara-cari.png" width="150" alt="Nara mencari dengan kaca pembesar">
+  <img src="mesin/assets/mascot/nara-jaga.png" width="150" alt="Nara membawa perisai">
+  <img src="mesin/assets/mascot/nara-rayakan.png" width="150" alt="Nara merayakan keberhasilan">
+</p>
+
+Nara terinspirasi dari kubung Sunda. Bulan sabit keemasan di dahinya dan syal jingga mengambil warna matahari dalam Selat Senja. Buka **Bantuan → Selamat datang di ArtemisOS** untuk mengikuti tur bersama Nara.
 
 ## Bantuan dalam bahasa Indonesia
 
@@ -62,6 +73,6 @@ Buka **Bantuan** di bilah menu. Ada 46 artikel tentang penggunaan desktop, aplik
 
 ## Cakupan rilis
 
-ArtemisOS 0.2.0-beta menggunakan kompositor Wayland, SDK dan aplikasi dari satu revisi LordOS. Mesin diambil saat perakitan. Identitas pihak ketiga, penamaan internal serta sebagian teks dan tampilan aplikasi hulu tetap dipertahankan. Media langsung menjalankan sesi desktop minimal. Pemasangan permanen, integrasi semua layanan, dan kompatibilitas perangkat fisik belum diverifikasi.
+ArtemisOS 0.2.1-beta menggunakan kompositor Wayland, SDK dan aplikasi dari satu revisi LordOS. Seluruh sumber mesin disertakan dalam repositori. Satu klona sudah mencakup [kompositor C](mesin/server/src), [aplikasi](mesin/apps), [SDK](mesin/sdk), [lingkungan eksekusi](mesin/runtime), [tema](mesin/themes), [perkakas](mesin/tools) dan [pengujian mesin](mesin/server/tests). Identitas pihak ketiga, penamaan internal serta sebagian teks dan tampilan aplikasi hulu tetap dipertahankan. Media langsung menjalankan sesi desktop minimal. Pemasangan permanen, integrasi semua layanan, dan kompatibilitas perangkat fisik belum diverifikasi.
 
 Laporkan masalah di [pelacak masalah](https://github.com/hairift/ArtemisOS/issues) dengan versi Linux, langkah reproduksi, hasil yang diharapkan dan hasil aktual. Hapus informasi pribadi dari log dan gambar.

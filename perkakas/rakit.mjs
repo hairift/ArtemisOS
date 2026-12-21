@@ -2,14 +2,8 @@ import { readFileSync,writeFileSync,cpSync,existsSync,readdirSync } from 'node:f
 import { execFileSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 process.chdir(fileURLToPath(new URL('../',import.meta.url)))
-const revisi='1d476365ceaf2d8669acfa57d9c282992cebc2e0'
 const baca=nama=>readFileSync(nama,'utf8')
-if(!existsSync('mesin')){
-  execFileSync('git',['init','mesin'])
-  execFileSync('git',['-C','mesin','fetch','--depth=1','https://github.com/lordbasex/LordOS.git',revisi],{stdio:'inherit'})
-  execFileSync('git',['-C','mesin','checkout','--detach',revisi])
-}
-if(!existsSync('mesin/tools/build-theme.mjs')) throw Error('Sumber mesin belum lengkap. Periksa unduhan di direktori mesin.')
+if(!existsSync('mesin/tools/build-theme.mjs')) throw Error('Sumber mesin tidak lengkap. Periksa integritas klona ArtemisOS.')
 if(!existsSync('mesin/node_modules/esbuild'))execFileSync('npm',['ci','--ignore-scripts','--no-audit','--no-fund'],{cwd:'mesin',stdio:'inherit',shell:process.platform==='win32'})
 const tujuan='mesin/themes/artemis/'
 cpSync('mesin/themes/default',tujuan,{recursive:true,filter:nama=>!nama.endsWith('assets')&&!nama.includes('.bundle.js')})
@@ -65,5 +59,5 @@ sunting('components/Dock.jsx',[
 sunting('components/Window.jsx',[
  ['TITLE_H = 40','TITLE_H = 44'],['#ff5f57','#ec775f'],['#febc2e','#e9b65d'],['#28c840','#52b99e'],['borderRadius: size / 2, direction','borderRadius: size * 0.32, direction']
 ])
-const { denganIdentitas } = await import('./bahasa.mjs')
-denganIdentitas(()=>execFileSync(process.execPath,['tools/build-theme.mjs','artemis','app-host','theme-host','sysapps'],{cwd:'mesin',stdio:'inherit'}))
+await import('./bahasa.mjs')
+execFileSync(process.execPath,['tools/build-theme.mjs','artemis','app-host','theme-host','sysapps'],{cwd:'mesin',stdio:'inherit'})

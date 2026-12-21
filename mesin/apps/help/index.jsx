@@ -4,7 +4,7 @@
 // app:<id> and help:<article> open Settings, an app or another article.
 import {
   View, Text, useTheme, useAppWindow, useVisitHistory, useLocale, t as tr, help, Markdown, ScrollView, SidebarItem, SectionTitle, Button,
-  getApp, wm, appName, settings, textDirection, SearchField, EmptyState, Hairline, Alma, spacing, typeScale,
+  getApp, wm, appName, settings, textDirection, SearchField, EmptyState, Hairline, Nara, spacing, typeScale,
   useSidebar, SidebarToggle, SidebarOverlay, SkinRegion, useSkinned, listPane, pickItem,
 } from '@lordos/sdk';
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -39,14 +39,12 @@ const SECTIONS = ['start', 'desktop', 'apps', 'system', 'settings'];
 // ---- welcome tour ----
 
 function TourArt({ step, compact }) {
-  const t = useTheme();
   const icons = [[], ['files', 'terminal', 'store'], [], ['settings', 'monitor'], ['clock', 'help'], ['help']][step] || [];
-  const glyph = ['', '', '⌕', '', '', '?'][step];
+  const penanda = { 0: 'wave', 2: 'confused', 5: 'celebrate' }[step];
   return (
     <View style={{ height: compact ? 72 : 120, flexDirection: 'row', gap: spacing.l, alignItems: 'center', justifyContent: 'center' }}>
-      {step === 0 ? <Alma pose="wave" size={compact ? 72 : 120} /> : null}
-      {icons.map((id) => { const a = getApp(id); return a?.Icon ? <a.Icon key={id} size={compact ? 56 : 84} /> : null; })}
-      {!icons.length && glyph ? <Text style={{ fontSize: 64, color: t.textDim }}>{glyph}</Text> : null}
+      {penanda ? <Nara pose={penanda} size={compact ? 72 : 120} /> : null}
+      {!penanda && icons.map((id) => { const a = getApp(id); return a?.Icon ? <a.Icon key={id} size={compact ? 56 : 84} /> : null; })}
     </View>
   );
 }
@@ -167,8 +165,8 @@ export default function Help() {
                 </View>
               );
             }) : (
-              // a search with nothing found: Alma confused (docs/LORDOS-BRAND.md, "Alma poses": empty states, Help), in the
-              // sidebar where the empty list is (240 px fits it), so the article in the main pane stays as it was; one Alma
+              // a search with nothing found: Nara (docs/LORDOS-BRAND.md, "Alma poses": empty states, Help), in the
+              // sidebar where the empty list is (240 px fits it), so the article in the main pane stays as it was; one Nara
               // per view, so none here while the main pane already shows its own (an article that does not exist)
               <EmptyState mascot={articleMissing ? undefined : 'confused'} title={tr('help.noResults')}
                 style={{ flex: 0, paddingHorizontal: spacing.s, paddingTop: spacing.xl }} />

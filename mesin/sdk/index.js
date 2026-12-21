@@ -155,7 +155,7 @@ export { errorText, statusText, codeError, parseCode } from './errors.js';
 export { logs } from './logs.js';
 export { parseLordLog, sortFiles, fileGroup, fileLabel, isPrevious, isOlder, levelMatch, LEVEL_MAX, cloudAccounts, inRange, rowText, exportLine, SOURCE_GROUPS, toggleGroup } from './logfile.js';
 export { LordOSLogo, LordOSGlyph, LordOSWordmark } from './logo.js';
-export { Alma, almaSource } from './mascot.js';
+export { Nara, sumberNara, Alma, almaSource } from './mascot.js';
 export { Alma as Lumo, almaSource as lumoSource } from './mascot.js';   // keep:lumo — the names until 0.8.9.6.3, for themes written then
 export { DesktopWidgets, registerWidgetType, setWidgets, desktopWidgets } from './widgets.js';
 export { BATTERY_DEFAULTS, batteryPrefs, batteryStep } from './batterypolicy.js';

@@ -29,7 +29,7 @@ Siapkan 2 inti prosesor dan sedikitnya 3 GiB memori. Anda dapat menggunakan mesi
 
 ```bash
 qemu-system-x86_64 -m 3072 -smp 2 -vga virtio -nic none -boot d \
-  -cdrom ArtemisOS-0.2.0-beta-amd64.iso
+  -cdrom ArtemisOS-0.2.1-beta-amd64.iso
 ```
 
 Untuk OVA, gunakan menu impor mesin virtual pada aplikasi virtualisasi. Tinjau alokasi sumber daya dan nonaktifkan integrasi folder bersama selama uji coba. Untuk ARM64, gunakan QEMU AArch64 dengan mesin virt, UEFI, kartu virtio-gpu-pci dan papan ketik USB. Konfigurasi pengujian tersedia di [skrip boot](media/boot.py).
@@ -45,7 +45,7 @@ Pilih Selat Senja pada menu awal. Sesi membuka akun lokal **pengguna** secara ot
 
 ## Membangun ulang
 
-Alur [Media langsung](.github/workflows/media.yml) berjalan secara manual dari GitHub Actions. Pilih cabang utama dan satu sasaran. Alur mengambil revisi mesin yang ditetapkan di [perakit](perkakas/rakit.mjs), membangun tema, mengompilasi kompositor, mengemas DEB dan menyiapkan sistem Debian 13 di dalam kontainer sementara.
+Alur [Media langsung](.github/workflows/media.yml) berjalan secara manual dari GitHub Actions. Pilih cabang utama dan satu sasaran. Alur membaca sumber dari [mesin](mesin) dalam klona yang sama, membangun tema, mengompilasi kompositor, mengemas DEB dan menyiapkan sistem Debian 13 di dalam kontainer sementara.
 
 Gunakan pelaksana sekali pakai untuk kompilasi media. Kontainer memakai hak istimewa untuk memasang sistem berkas sementara. Jalankan hanya dari sumber yang telah diperiksa. Paket Debian mengikuti repositori saat perakitan sehingga hasil berbeda waktu dapat memiliki versi berbeda. Periksa TSV untuk mengetahui versi yang digunakan.
 

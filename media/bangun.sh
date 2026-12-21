@@ -14,7 +14,7 @@ apt-get update -qq
 apt-get install -y --no-install-recommends build-essential pkg-config libxkbcommon-dev libwayland-dev libwayland-bin wayland-protocols libcrypt-dev libxcb1-dev ca-certificates debootstrap squashfs-tools xorriso grub-common $grub mtools dosfstools python3 xz-utils
 cd /mesin
 make -s -C server SESSIOND=0 -j3 build/lord-server
-versi=0.2.0~beta1
+versi=0.2.1~beta1
 tujuan=/paket/usr/lib/artemisos
 mkdir -p "$tujuan"/{themes,bin} /paket/DEBIAN /paket/usr/share/doc/artemisos
 strip -o "$tujuan/bin/lord-server" server/build/lord-server
@@ -92,9 +92,9 @@ mksquashfs /sistem /citra/live/filesystem.squashfs -comp zstd -noappend -no-prog
 cat >/citra/boot/grub/grub.cfg <<'EOF'
 set timeout=3
 set default=0
-menuentry 'ArtemisOS 0.2.0 Beta | Selat Senja' {
+menuentry 'ArtemisOS 0.2.1 Beta | Selat Senja' {
   linux /live/linux boot=live components quiet console=tty0
   initrd /live/initrd
 }
 EOF
-grub-mkrescue -o "/keluaran/ArtemisOS-0.2.0-beta-$arsitektur.iso" /citra -- -volid ARTEMIS_LIVE
+grub-mkrescue -o "/keluaran/ArtemisOS-0.2.1-beta-$arsitektur.iso" /citra -- -volid ARTEMIS_LIVE

@@ -1,4 +1,6 @@
-/mesin/
+/mesin/themes/artemis/
+/mesin/assets/help/id/
+__pycache__/
 /LordOS-main/
 /*.zip
 /hasil/

@@ -17,7 +17,7 @@ subprocess.run(["qemu-img", "compare", "-f", "raw", "-F", "vmdk", citra, cakram]
 acuan = Path("mesin/tools/iso/build-ova.sh").read_text()
 isi = acuan[acuan.index("<?xml"):acuan.index("</Envelope>")+11]
 for lama, baru in {
-    "$NAME": nama, "$VERSION": "0.2.0-beta", "$VMDK_B": str(cakram.stat().st_size),
+    "$NAME": nama, "$VERSION": "0.2.1-beta", "$VMDK_B": str(cakram.stat().st_size),
     "$((DISK_GB * 1073741824))": str(citra.stat().st_size),
     "$UUID_VM": str(uuid.uuid4()), "$UUID_DISK": str(uuid.uuid4()),
     "LordOS": "ArtemisOS", "https://lordos.org": "https://github.com/hairift/ArtemisOS",

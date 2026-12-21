@@ -1,10 +1,10 @@
-// About LordOS: real system data (/proc) and display server stats.
+// Informasi ArtemisOS dan statistik kompositor dari sistem yang sedang berjalan.
 import { version as reactVersion } from 'react';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { View, Text, Button, ScrollView, wm, LordOSLogo, LordOSWordmark, Alma, screen, lordosVersion, useTheme, useSystemInfo, useServerStats, memUsedKB, formatBytes, formatDuration, formatNumber, typeScale, codeStatus, isSystemApp, t as tr, SkinRegion, useSkinned } from '@lordos/sdk';
+import { View, Text, Button, ScrollView, wm, Image, Nara, screen, lordosVersion, useTheme, useSystemInfo, useServerStats, memUsedKB, formatBytes, formatDuration, formatNumber, typeScale, codeStatus, isSystemApp, t as tr, SkinRegion, useSkinned } from '@lordos/sdk';
 
 export function Icon({ size }) {
-  return <LordOSLogo size={size} />;
+  return <Image src="asset:mascot/nara-sapa.png" style={{width:size,height:size,objectFit:"contain"}} />;
 }
 
 // One line of the spec list, as in a classic "About" window: the label in a trailing-aligned column
@@ -71,7 +71,7 @@ export default function About() {
   const info = useSystemInfo(5000);
   const st = useServerStats(2000);
   const cpu = info.cpu.replace(/\(R\)|\(TM\)|CPU|Processor/g, '').replace(/ Rev [\d.]+$/, '').replace(/\s+/g, ' ').trim();
-  const ver = lordosVersion(info);
+  const ver = { version: "0.2.1", channel: "beta", build: "LordOS " + lordosVersion(info).version };
   const code = useMemo(() => codeStatus(), []);
   const caseId = useMemo(() => { try { return lord.fan.caseConfig(); } catch (e) { return null; } }, []);
   const cs = CODE[code.refused?.length ? 'invalid' : code.state] || CODE.development;
@@ -101,8 +101,8 @@ export default function About() {
     <ScrollView style={{ flex: 1 }}>
     <View style={{ minHeight: boxH, alignItems: 'center', paddingHorizontal: 20, paddingTop: 20, paddingBottom: 16 }}>
       <SkinRegion app="about" region="banner" model={vm}>
-      <Icon size={64} />
-      <View style={{ marginTop: 12 }}><LordOSWordmark size={typeScale.largeTitle} crown={false} /></View>
+      <Nara pose="wave" size={106} />
+      <View style={{ marginTop: 12 }}><Text style={{fontFamily:"brand",fontSize:typeScale.largeTitle,fontWeight:700,color:t.text}}>ArtemisOS</Text></View>
       <Text style={{ fontSize: typeScale.callout, color: t.textDim, marginTop: 2 }}>{ver.channel ? tr('about.versionChannel', { v: ver.version, channel: ver.channel }) : tr('about.version', { v: ver.version })}</Text>
       {ver.build ? <Text style={{ fontSize: typeScale.caption, color: t.textDim, marginTop: 1 }}>{tr('about.build', { b: ver.build })}</Text> : null}
       <View style={{ flexDirection: 'row', gap: 6, marginTop: 8 }}>
@@ -138,7 +138,7 @@ export default function About() {
       </View>
       <View style={{ flex: 1, minHeight: 12 }} />
       <View style={{ alignSelf: 'stretch', flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 24 }}>
-        <Alma pose="avatar" size={24} />
+        <Image src="asset:mascot/nara-jaga.png" style={{width:32,height:32,objectFit:"contain"}} />
         <Text style={{ flex: 1, fontSize: typeScale.caption, color: t.textDim, textAlign: 'start', lineHeight: 1.4 }}>{tr('about.credits')}</Text>
       </View>
       {/* the Android image's base, credited here and not in Settings → Android's version row, which names the image

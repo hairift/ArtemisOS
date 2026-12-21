@@ -14,5 +14,6 @@ export function liveStartWindow(info, hasApp) {
   if (info && info.firstAccount) return hasApp('installer') ? ['installer'] : null;
   if (!info || !info.live) return null;
   if (info.liveCheck && hasApp('sysinfo')) return ['sysinfo', { args: { tab: 'perf' } }];
-  return hasApp('installer') ? ['installer'] : null;
+  // Sesi langsung ArtemisOS membuka desktop tanpa memulai pemasang.
+  return null;
 }

@@ -25,7 +25,7 @@ make -C mesin/server -j4 build/lord-server-test
 python3 perkakas/pratinjau.py --jendela
 ```
 
-Perintah perakitan pertama mengambil revisi mesin yang ditetapkan di `perkakas/rakit.mjs`, memasang dependensi dari berkas kunci npm dan membuat tema di `mesin/themes/artemis`. Koneksi internet diperlukan. Perubahan di direktori hasil perakitan bisa tertimpa. Sunting sumber dalam `artemis` atau aturan integrasi di `perkakas`, kemudian rakit ulang. Gunakan salinan repositori baru bila direktori mesin berasal dari versi lain. Paket unduhan berisi hasil kompilasi dan sebagian sumber mesin. Gunakan klona Git terpisah untuk membangun ulang dari awal.
+Sumber mesin tersedia di `mesin/` sejak klona pertama. Perintah perakitan memasang dependensi dari berkas kunci npm dan membuat tema di `mesin/themes/artemis`. Koneksi internet diperlukan. Perubahan di direktori hasil perakitan bisa tertimpa. Sunting tema dalam `artemis`, kode mesin dalam `mesin` atau aturan integrasi di `perkakas`, kemudian rakit ulang. Gunakan salinan repositori baru bila direktori mesin berasal dari versi lain. Paket unduhan berisi hasil kompilasi dan sebagian sumber mesin. Gunakan klona Git terpisah untuk membangun ulang dari awal.
 
 ## Memakai sesi uji
 
@@ -48,7 +48,7 @@ python3 perkakas/pratinjau.py --jendela --uji
 bash perkakas/paket.sh
 ```
 
-Rangkaian regresi menjalankan 20 kelompok uji mesin, antara lain penataan jendela, bahasa, tanggal, peluncur, bilah menu dan latar. Di Windows, pemuat modul mengubah jalur absolut menjadi URL berkas agar Node dapat membacanya.
+Rangkaian regresi menjalankan 21 kelompok uji mesin, antara lain penataan jendela, bahasa, tanggal, peluncur, bilah menu dan latar. Di Windows, pemuat modul mengubah jalur absolut menjadi URL berkas agar Node dapat membacanya.
 
 Paket dan SHA256SUMS-pratinjau akan berada di `hasil`. Untuk membuat ulang aset, pasang `sharp` dengan `npm install --no-save --package-lock=false sharp`, kemudian jalankan `node perkakas/senja.cjs` dan `node perkakas/ikon.cjs` dari akar proyek. Rakit ulang setelah mengganti aset.
 
