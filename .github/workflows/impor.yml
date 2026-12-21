@@ -1,0 +1,23 @@
+name: Impor sumber mesin
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  impor:
+    runs-on: ubuntu-24.04
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Salin pohon terverifikasi tanpa menjalankan kode hulu
+        run: |
+          set -euo pipefail
+          test ! -e mesin
+          revisi=1d476365ceaf2d8669acfa57d9c282992cebc2e0
+          git fetch --no-tags --depth=1 https://github.com/lordbasex/LordOS.git "$revisi"
+          test "$(git rev-parse "$revisi^{tree}")" = d471e0d07801772585541965b5913199b2750346
+          git read-tree --prefix=mesin/ "$revisi"
+          git config user.name hairift
+          git config user.email 241956281+hairift@users.noreply.github.com
+          git commit --quiet -m "Sertakan seluruh sumber mesin LordOS 1d47636 beserta lisensi dan izin eksekusi"
+          test "$(git rev-parse HEAD:mesin)" = d471e0d07801772585541965b5913199b2750346
+          git push origin HEAD:main
