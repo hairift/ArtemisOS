@@ -16,13 +16,15 @@ for (const nama of readdirSync(bantuan+'en').filter(nama=>nama.endsWith('.md')))
   writeFileSync(bantuan+'id/'+nama,['---','title: '+judul,...kepala,'keywords: '+kata.join(', '),'---','# '+judul,'',isi.join('\n\n'),''].join('\n'))
 }
 const direktori = 'mesin/assets/locales/id/'
-for (const nama of ['shell','about','help']) {
+for (const nama of ['shell','about','help','apps']) {
   const jalur = direktori+nama+'.json'
   const pesan = JSON.parse(baca(jalur))
   for (const kunci of Object.keys(pesan)) {
     if (/^(menu\.about|help\.|tour\.|desktop\.|app\.about)/.test(kunci)) pesan[kunci]=pesan[kunci].replaceAll('LordOS','ArtemisOS')
   }
+  if(nama==='apps') pesan.about='Tentang ArtemisOS'
   if(nama==='about') Object.assign(pesan,{
+    build:'Mesin {b}',buildLabel:'Mesin',codeDevelopment:'Versi pengembangan',
     tagline:'Selat Senja · Desktop Linux berbasis Debian dan Wayland',
     credits:'ArtemisOS oleh hairift. Mesin desktop LordOS oleh iPERFEX dan kontributor. Kode utama menggunakan lisensi MIT.',
     codeDevNote:'Versi pengembangan tanpa tanda tangan digital.'

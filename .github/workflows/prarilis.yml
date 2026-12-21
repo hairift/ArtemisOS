@@ -1,0 +1,47 @@
+name: Salin hasil uji ke draf
+on:
+  workflow_dispatch:
+    inputs:
+      pengujian:
+        description: Nomor proses Media langsung yang lulus
+        required: true
+      arsitektur:
+        type: choice
+        options: [amd64, arm64, pi5]
+permissions:
+  actions: read
+  contents: write
+jobs:
+  unggah:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Periksa asal paket
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NOMOR: ${{ inputs.pengujian }}
+        run: |
+          [[ "$NOMOR" =~ ^[0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$NOMOR" | jq -e '.conclusion=="success" and .head_branch=="main" and .event=="workflow_dispatch" and .path==".github/workflows/media.yml"'
+          test "$(gh release view v0.2.0-beta -R "$GITHUB_REPOSITORY" --json isDraft -q .isDraft)" = true
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.pengujian }}
+          name: media-${{ inputs.arsitektur }}
+          path: paket
+      - name: Unggah media dan jumlah periksa
+        working-directory: paket
+        env:
+          GH_TOKEN: ${{ github.token }}
+          JENIS: ${{ inputs.arsitektur }}
+        run: |
+          if [ "$JENIS" = pi5 ]; then
+            berkas=(*pi5.img.xz paket-pi5.tsv)
+            xz -t "${berkas[0]}"
+          else
+            berkas=(*"$JENIS".iso *"$JENIS".deb "paket-$JENIS.tsv")
+            if [ "$JENIS" = amd64 ]; then berkas+=(*amd64.ova); fi
+            dpkg-deb --info *deb
+          fi
+          sha256sum "${berkas[@]}" > "SHA256SUMS-$JENIS"
+          gh release upload v0.2.0-beta -R "$GITHUB_REPOSITORY" "${berkas[@]}" "SHA256SUMS-$JENIS"

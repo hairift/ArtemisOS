@@ -36,3 +36,15 @@ uji('Tautan lokal dokumentasi tersedia',()=>{
     }
   }
 })
+
+uji('Seluruh artikel memiliki judul unik dan petunjuk bahasa Indonesia',()=>{
+  const kumpulan=JSON.parse(readFileSync('artemis/bantuan.json','utf8'))
+  const judul=new Set()
+  for(const [kode,[nama,...paragraf]] of Object.entries(kumpulan)){
+    periksa.match(kode,/^[a-z0-9-]+$/)
+    periksa.ok(nama && !judul.has(nama),kode)
+    judul.add(nama)
+    periksa.ok(paragraf.length>=2 && paragraf.every(teks=>teks.length>25),kode)
+  }
+  periksa.equal(judul.size,46)
+})
