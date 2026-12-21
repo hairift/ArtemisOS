@@ -8,7 +8,7 @@
 
 ArtemisOS adalah desktop Linux berbahasa Indonesia yang dikembangkan dari [LordOS](https://github.com/lordbasex/LordOS). Pada edisi **Selat Senja**, bilah menu mengikuti jendela aktif, peluncur menempatkan aplikasi di tepi bawah layar, dan penghitung waktu fokus tetap terlihat di sudut meja kerja.
 
-![Desktop ArtemisOS dengan latar Selat Senja dan penghitung waktu fokus](panduan/desktop.png)
+![Hasil boot ISO AMD64 di QEMU dengan latar Selat Senja dan Waktu fokus](panduan/langsung.png)
 
 ## Memilih cara mencoba
 
@@ -50,6 +50,15 @@ python3 perkakas/pratinjau.py --jendela
 Buka **Bantuan** di bilah menu. Ada 46 artikel tentang penggunaan desktop, aplikasi dan perangkat. Ketik kata kunci seperti “fokus”, “berkas”, atau “pintasan” untuk menemukan langkah yang sesuai.
 
 ![Pencarian dan daftar topik dalam aplikasi Bantuan](panduan/bantuan.png)
+
+## Hasil pengujian
+
+| Media | Pemeriksaan |
+| --- | --- |
+| [ISO AMD64 dan OVA](https://github.com/hairift/ArtemisOS/actions/runs/50814148689) | Boot ISO dan cakram VMDK di QEMU hingga [desktop](panduan/langsung.png). Isi VMDK dibandingkan dengan ISO. |
+| [ISO ARM64](https://github.com/hairift/ArtemisOS/actions/runs/50814140015) | Boot UEFI hingga [desktop ARM64](panduan/arm64.png) di QEMU. |
+| [Raspberry Pi 5](https://github.com/hairift/ArtemisOS/actions/runs/50812576116) | Pemeriksaan berkas awal, partisi, FAT dan ext4. Belum diuji di papan fisik. |
+| [Pratinjau Linux](https://github.com/hairift/ArtemisOS/actions/runs/50814609494) | Ekstraksi, pemeriksaan SHA-256 dan pembukaan jendela uji di Debian 13. |
 
 ## Cakupan rilis
 
