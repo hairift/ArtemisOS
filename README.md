@@ -10,6 +10,10 @@ ArtemisOS adalah desktop Linux berbahasa Indonesia yang dikembangkan dari [LordO
 
 ![Hasil boot ISO AMD64 di QEMU dengan latar Selat Senja dan Waktu fokus](panduan/langsung.png)
 
+## Kode sumber
+
+Kode kompositor tersedia langsung di [mesin/server/src/main.c](mesin/server/src/main.c). Buka [Makefile](mesin/server/Makefile) untuk melihat target kompilasinya. Sumber lain mencakup [aplikasi desktop](mesin/apps), [mesin antarmuka](mesin/runtime), [penulis citra dalam Rust](mesin/desktop/imager/core/src) dan [tema ArtemisOS](artemis). Lihat [panduan kompilasi](PANDUAN.md) untuk membangun dari satu klona.
+
 ## Memilih cara mencoba
 
 [Unduh rilis beta](https://github.com/hairift/ArtemisOS/releases) · [Panduan media](MEDIA.md) · [Kompilasi dan pengujian](PANDUAN.md) · [Lisensi](LISENSI.md)
@@ -55,6 +59,8 @@ python3 perkakas/pratinjau.py --jendela
 </p>
 
 Nara terinspirasi dari kubung Sunda. Bulan sabit keemasan di dahinya dan syal jingga mengambil warna matahari dalam Selat Senja. Buka **Bantuan → Selamat datang di ArtemisOS** untuk mengikuti tur bersama Nara.
+
+![Nara dalam tur desktop ArtemisOS](panduan/nara.png)
 
 ## Bantuan dalam bahasa Indonesia
 

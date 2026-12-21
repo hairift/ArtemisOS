@@ -16,6 +16,11 @@ jobs:
       - run: node mesin/tools/code-manifest.mjs --check
       - run: node perkakas/regresi.mjs
       - run: node --test perkakas/hasil-uji.mjs
+      - name: Uji pencarian dan maskot Bantuan
+        working-directory: mesin/server
+        run: node tests/menubar_test.mjs help_skin_scene.mjs
+      - name: Pastikan perakitan tidak mengubah sumber
+        run: git diff --exit-code
       - name: Periksa sintaks perkakas
         run: |
           bash -n media/bangun.sh

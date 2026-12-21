@@ -30,3 +30,18 @@ uji('Setiap aplikasi bawaan memiliki ikon pada tema hasil rakitan',()=>{
     periksa.ok(existsSync('mesin/themes/artemis/assets/'+kode+'.png'),kode)
   }
 })
+
+uji('Sumber C dan perangkat perakitan tersedia tanpa mengambil repositori tambahan',()=>{
+  for (const jalur of ['server/src/main.c','server/Makefile','sdk/index.js','tools/build-theme.mjs','desktop/imager/core/src/lib.rs']) {
+    periksa.ok(baca(jalur).length>100,jalur)
+  }
+})
+uji('Empat ilustrasi Nara tersedia sebagai PNG transparan',()=>{
+  const tampilan=baca('sdk/mascot.js')
+  for (const nama of ['sapa','cari','jaga','rayakan']) {
+    const gambar=readFileSync('mesin/assets/mascot/nara-'+nama+'.png')
+    periksa.equal(gambar.toString('ascii',1,4),'PNG')
+    periksa.equal(gambar[25],6,nama)
+    periksa.ok(tampilan.includes("'"+nama+"'"))
+  }
+})

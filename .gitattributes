@@ -1,3 +1,8 @@
 * text=auto eol=lf
 *.png binary
 *.jpg binary
+
+# Header kompositor dan pengujiannya memakai C. Pustaka eksternal dipisahkan.
+mesin/server/src/**/*.h linguist-language=C
+mesin/server/tests/**/*.h linguist-language=C
+mesin/third_party/** linguist-vendored

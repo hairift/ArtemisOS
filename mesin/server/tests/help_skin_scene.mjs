@@ -1,6 +1,6 @@
 // help_skin_scene.mjs — a scene of tests/menubar_test.mjs (not run by itself): Help with its list of articles stubbed
 // (tests/app_skin_helpers.js). select() opens only a listed article or the tour; the search narrows the list; a search with
-// nothing found shows Alma confused in Help's own sidebar (docs/LORDOS-BRAND.md, "Alma poses"), once.
+// nothing found shows Nara in Help's own sidebar (docs/LORDOS-BRAND.md, "Alma poses"), once.
 import { mountStubbed, commonChecks, check, flush, shown, settings } from './app_skin_helpers.js';
 import Help from '../../apps/help/index.jsx';
 
@@ -11,7 +11,7 @@ const srcs = new Map();
 globalThis.lord.setProp = (id, k, v) => { if (k === 'src') { if (v) srcs.set(id, String(v)); else srcs.delete(id); } };
 const { parents, removed, styles, texts } = globalThis.__lordTest;
 const inTree = (id) => { for (let n = id; n; n = parents.get(n)) if (removed.has(n)) return false; return true; };
-const almas = (pose) => [...srcs].filter(([id, s]) => s.startsWith(`asset:mascot/alma-${pose}-`) && inTree(id)).length;
+const pencarianNara = () => [...srcs].filter(([id, s]) => s === "asset:mascot/nara-cari.png" && inTree(id)).length;
 const st = await mountStubbed('help', Help);
 const m = () => st.seen.sidebar;
 check('help: the tour and the articles', m() && m().items[0].key === '@tour' && m().items.some((x) => x.key === 'files'), JSON.stringify(m() && m().items.map((x) => x.key)));
@@ -25,15 +25,15 @@ m().actions.select('@tour');
 await flush();
 check('help: the tour', m().items[0].selected);
 await commonChecks('help', st, { bar: 'sidebar' });
-// a search that finds nothing: the skin's list is empty; Help's own sidebar shows the empty state with Alma confused
-check('help: no Alma before the search', almas('confused') === 0);
+// a search that finds nothing: the skin's list is empty; Help's own sidebar shows the empty state with Nara
+check('help: no search illustration before the search', pencarianNara() === 0);
 m().actions.search('zzzz-nothing');
 await flush();
 check('help: a search with nothing found empties the list', m().items.length === 0, JSON.stringify(m().items));
 settings.set({ themeParts: { layouts: false } });
 await flush();
 check('help: no results says so', shown('help.noResults'));
-check('help: no results shows Alma confused, once', almas('confused') === 1, String(almas('confused')));
+check('help: no results shows Nara, once', pencarianNara() === 1, String(pencarianNara()));
 // the title takes the sidebar's whole width (QA ws168: shrunk to its measured width it broke into one more line than
 // measured, and "No se encontraron artículos." showed only "No se encontraron")
 const titleNode = [...texts].filter(([id, v]) => v === 'help.noResults' && inTree(id)).map(([id]) => parents.get(id))[0];
