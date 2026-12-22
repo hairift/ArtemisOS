@@ -327,7 +327,7 @@
   "check.private": "Rapporten innehåller inget kontonamn, ingen e-post, inga filnamn, länkar eller lösenord.",
   "check.copy": "Kopiera rapport",
   "check.copied": "Rapporten har kopierats",
-  "check.noBrowser": "Ingen webbläsare öppnade sidan. Rapporten har kopierats: öppna github.com/lordbasex/LordOS/issues i en webbläsare och klistra in den i en ny rapport om molnleverantör.",
+  "check.noBrowser": "Ingen webbläsare öppnade sidan. Rapporten har kopierats: öppna github.com/hairift/ArtemisOS/issues i en webbläsare och klistra in den i en ny rapport om molnleverantör.",
   "check.step.about": "Information om utrymme",
   "check.step.list": "Lista kontot",
   "check.step.folder": "Skapa en kontrollmapp",

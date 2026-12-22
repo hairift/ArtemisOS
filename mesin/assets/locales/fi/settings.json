@@ -745,7 +745,7 @@
   "lang.search": "Etsi kieliä",
   "lang.ready": "VALMIS KÄYTTÖÖN",
   "lang.notYet": "EI VIELÄ KÄÄNNETTY",
-  "lang.notYetHint": "ArtemisOS:ää ei ole vielä käännetty kielelle {name}. Voit jo käyttää sen päivämäärä- ja lukumuotoja alla olevalla Alue-asetuksella ja pyytää kieltä osoitteessa github.com/lordbasex/LordOS/issues.",
+  "lang.notYetHint": "ArtemisOS:ää ei ole vielä käännetty kielelle {name}. Voit jo käyttää sen päivämäärä- ja lukumuotoja alla olevalla Alue-asetuksella ja pyytää kieltä osoitteessa github.com/hairift/ArtemisOS/issues.",
   "lang.none": "Yksikään kieli ei vastaa hakua.",
   "lang.count": {
     "one": "ArtemisOS on saatavilla {count} kielellä",

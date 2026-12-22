@@ -773,7 +773,7 @@
   "lang.search": "البحث عن لغات",
   "lang.ready": "جاهزة للاستخدام",
   "lang.notYet": "غير مترجمة بعد",
-  "lang.notYetHint": "لم يُترجَم ArtemisOS بعد إلى {name}. يمكنك من الآن استخدام تنسيقات التاريخ والأرقام الخاصة بها عبر «المنطقة» أدناه، وطلب اللغة على github.com/lordbasex/LordOS/issues.",
+  "lang.notYetHint": "لم يُترجَم ArtemisOS بعد إلى {name}. يمكنك من الآن استخدام تنسيقات التاريخ والأرقام الخاصة بها عبر «المنطقة» أدناه، وطلب اللغة على github.com/hairift/ArtemisOS/issues.",
   "lang.none": "لا توجد لغة مطابقة.",
   "lang.count": {
     "zero": "ArtemisOS متاح بـ {count} لغة",

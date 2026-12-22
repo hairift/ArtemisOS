@@ -309,7 +309,7 @@
   "check.private": "レポートにはアカウント名、メール、ファイル名、リンク、パスワードは含まれません。",
   "check.copy": "レポートをコピー",
   "check.copied": "レポートをコピーしました",
-  "check.noBrowser": "ページを開く Web ブラウザがありませんでした。レポートはコピー済みです：ブラウザで github.com/lordbasex/LordOS/issues を開き、新しいクラウドプロバイダのレポートに貼り付けてください。",
+  "check.noBrowser": "ページを開く Web ブラウザがありませんでした。レポートはコピー済みです：ブラウザで github.com/hairift/ArtemisOS/issues を開き、新しいクラウドプロバイダのレポートに貼り付けてください。",
   "check.step.about": "容量の情報",
   "check.step.list": "アカウントの一覧を取得",
   "check.step.folder": "確認用フォルダを作成",

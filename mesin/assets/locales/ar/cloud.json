@@ -399,7 +399,7 @@
   "check.private": "لا يحتوي التقرير على اسم حساب أو بريد إلكتروني أو أسماء ملفات أو روابط أو كلمات سر.",
   "check.copy": "نسخ التقرير",
   "check.copied": "نُسخ التقرير",
-  "check.noBrowser": "لم يفتح أي متصفح ويب الصفحة. نُسخ التقرير: افتح github.com/lordbasex/LordOS/issues في متصفح والصقه في تقرير جديد عن مزوّد سحابي.",
+  "check.noBrowser": "لم يفتح أي متصفح ويب الصفحة. نُسخ التقرير: افتح github.com/hairift/ArtemisOS/issues في متصفح والصقه في تقرير جديد عن مزوّد سحابي.",
   "check.step.about": "معلومات المساحة",
   "check.step.list": "سرد محتوى الحساب",
   "check.step.folder": "إنشاء مجلد الفحص",

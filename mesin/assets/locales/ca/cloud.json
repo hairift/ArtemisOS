@@ -327,7 +327,7 @@
   "check.private": "L’informe no conté cap nom de compte, correu electrònic, nom de fitxer, enllaç ni contrasenya.",
   "check.copy": "Copia l’informe",
   "check.copied": "S’ha copiat l’informe",
-  "check.noBrowser": "Cap navegador web no ha obert la pàgina. L’informe s’ha copiat: obre github.com/lordbasex/LordOS/issues en un navegador i enganxa’l en un informe nou de proveïdor de Núvol.",
+  "check.noBrowser": "Cap navegador web no ha obert la pàgina. L’informe s’ha copiat: obre github.com/hairift/ArtemisOS/issues en un navegador i enganxa’l en un informe nou de proveïdor de Núvol.",
   "check.step.about": "Informació d’espai",
   "check.step.list": "Llista el compte",
   "check.step.folder": "Crea una carpeta de comprovació",

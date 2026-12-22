@@ -752,7 +752,7 @@
   "lang.search": "Ieškoti kalbų",
   "lang.ready": "PARUOŠTOS NAUDOTI",
   "lang.notYet": "DAR NEIŠVERSTA",
-  "lang.notYetHint": "ArtemisOS dar neišversta į kalbą „{name}“. Jau dabar galite naudoti jos datų ir skaičių formatus, pasirinkę regioną žemiau, o kalbos paprašyti adresu github.com/lordbasex/LordOS/issues.",
+  "lang.notYetHint": "ArtemisOS dar neišversta į kalbą „{name}“. Jau dabar galite naudoti jos datų ir skaičių formatus, pasirinkę regioną žemiau, o kalbos paprašyti adresu github.com/hairift/ArtemisOS/issues.",
   "lang.none": "Jokia kalba neatitinka.",
   "lang.count": {
     "one": "ArtemisOS veikia {count} kalba",

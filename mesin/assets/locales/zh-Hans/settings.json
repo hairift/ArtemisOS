@@ -738,7 +738,7 @@
   "lang.search": "搜索语言",
   "lang.ready": "可以使用",
   "lang.notYet": "尚未翻译",
-  "lang.notYetHint": "ArtemisOS 尚未翻译成{name}。你已经可以通过下方的“地区”使用其日期和数字格式，也可以在 github.com/lordbasex/LordOS/issues 申请该语言。",
+  "lang.notYetHint": "ArtemisOS 尚未翻译成{name}。你已经可以通过下方的“地区”使用其日期和数字格式，也可以在 github.com/hairift/ArtemisOS/issues 申请该语言。",
   "lang.none": "没有匹配的语言。",
   "lang.count": {
     "other": "ArtemisOS 支持 {count} 种语言"

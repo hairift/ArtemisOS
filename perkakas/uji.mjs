@@ -32,7 +32,13 @@ uji('Semua ikon Nara ada, unik, dan berukuran 256 piksel',()=>{
 uji('Tautan lokal dokumentasi tersedia',()=>{
   for(const nama of ['README.md','PANDUAN.md','LISENSI.md','MEDIA.md']){
     for(const [,tautan] of readFileSync(nama,'utf8').matchAll(/\]\(([^)]+)\)/g)){
-      if(!tautan.startsWith('https:'))periksa.ok(existsSync(tautan),tautan)
+      if(tautan.startsWith('https:'))continue
+      const [jalur,bagian]=tautan.split('#')
+      periksa.ok(existsSync(jalur||nama),tautan)
+      if(bagian){
+        const judul=readFileSync(jalur||nama,'utf8').split(/\r?\n/).filter(teks=>/^#+ /.test(teks))
+        periksa.ok(judul.some(teks=>teks.replace(/^#+ /,'').toLowerCase().replaceAll(' ','-')===bagian),tautan)
+      }
     }
   }
 })

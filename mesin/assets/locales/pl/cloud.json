@@ -363,7 +363,7 @@
   "check.private": "Raport nie zawiera nazwy konta, adresu e-mail, nazw plików, linków ani haseł.",
   "check.copy": "Kopiuj raport",
   "check.copied": "Skopiowano raport",
-  "check.noBrowser": "Żadna przeglądarka nie otworzyła strony. Raport został skopiowany: otwórz github.com/lordbasex/LordOS/issues w przeglądarce i wklej go do nowego zgłoszenia dostawcy Chmury.",
+  "check.noBrowser": "Żadna przeglądarka nie otworzyła strony. Raport został skopiowany: otwórz github.com/hairift/ArtemisOS/issues w przeglądarce i wklej go do nowego zgłoszenia dostawcy Chmury.",
   "check.step.about": "Informacje o miejscu",
   "check.step.list": "Wyświetl zawartość konta",
   "check.step.folder": "Utwórz folder testowy",

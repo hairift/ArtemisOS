@@ -345,7 +345,7 @@
   "check.private": "Ataskaitoje nėra paskyros pavadinimo, el. pašto, failų pavadinimų, nuorodų ar slaptažodžių.",
   "check.copy": "Kopijuoti ataskaitą",
   "check.copied": "Ataskaita nukopijuota",
-  "check.noBrowser": "Jokia žiniatinklio naršyklė neatidarė puslapio. Ataskaita nukopijuota: atidarykite github.com/lordbasex/LordOS/issues naršyklėje ir įklijuokite ją į naują Debesies paslaugų teikėjo ataskaitą.",
+  "check.noBrowser": "Jokia žiniatinklio naršyklė neatidarė puslapio. Ataskaita nukopijuota: atidarykite github.com/hairift/ArtemisOS/issues naršyklėje ir įklijuokite ją į naują Debesies paslaugų teikėjo ataskaitą.",
   "check.step.about": "Informacija apie vietą",
   "check.step.list": "Paskyros turinio sąrašas",
   "check.step.folder": "Patikros aplanko sukūrimas",

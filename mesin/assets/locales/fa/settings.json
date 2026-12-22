@@ -745,7 +745,7 @@
   "lang.search": "جستجوی زبان‌ها",
   "lang.ready": "آمادهٔ استفاده",
   "lang.notYet": "هنوز ترجمه نشده",
-  "lang.notYetHint": "ArtemisOS هنوز به {name} ترجمه نشده است. از همین حالا می‌توانید قالب‌های تاریخ و عدد آن را با «منطقه» در پایین به کار ببرید و این زبان را در github.com/lordbasex/LordOS/issues درخواست کنید.",
+  "lang.notYetHint": "ArtemisOS هنوز به {name} ترجمه نشده است. از همین حالا می‌توانید قالب‌های تاریخ و عدد آن را با «منطقه» در پایین به کار ببرید و این زبان را در github.com/hairift/ArtemisOS/issues درخواست کنید.",
   "lang.none": "هیچ زبانی مطابقت ندارد.",
   "lang.count": {
     "one": "ArtemisOS به {count} زبان در دسترس است",

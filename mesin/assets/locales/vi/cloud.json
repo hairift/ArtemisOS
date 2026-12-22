@@ -309,7 +309,7 @@
   "check.private": "Báo cáo không chứa tên tài khoản, email, tên tệp, liên kết hay mật khẩu.",
   "check.copy": "Sao chép báo cáo",
   "check.copied": "Đã sao chép báo cáo",
-  "check.noBrowser": "Không có trình duyệt web nào mở trang. Báo cáo đã được sao chép: hãy mở github.com/lordbasex/LordOS/issues trong trình duyệt và dán vào một báo cáo nhà cung cấp Đám mây mới.",
+  "check.noBrowser": "Không có trình duyệt web nào mở trang. Báo cáo đã được sao chép: hãy mở github.com/hairift/ArtemisOS/issues trong trình duyệt và dán vào một báo cáo nhà cung cấp Đám mây mới.",
   "check.step.about": "Thông tin dung lượng",
   "check.step.list": "Liệt kê tài khoản",
   "check.step.folder": "Tạo thư mục kiểm tra",

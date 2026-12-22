@@ -48,6 +48,26 @@ with open(folder / (awalan+"qemu.log"), "w") as catatan:
                 print(urutan, layar.size, hijau, terang, flush=True)
                 if hijau > 1500 and terang > 35:
                     layar.save(folder / (awalan+"desktop.png"))
+                    # Jalankan perintah melalui pencarian desktop dan papan ketik virtual.
+                    if not arm and not cakram:
+                        def tombol(kode, tunggu=0.19):
+                            print("sendkey", kode, 70, file=proses.stdin, flush=True)
+                            time.sleep(tunggu)
+                        time.sleep(2)
+                        tombol("meta_l-spc", 1)
+                        for huruf in "terminal":
+                            tombol(huruf)
+                        time.sleep(1)
+                        tombol("ret", 3)
+                        for huruf in "fastfetch":
+                            tombol(huruf)
+                        tombol("ret", 4)
+                        laporan = folder / "terminal.ppm"
+                        print("screendump", laporan, file=proses.stdin, flush=True)
+                        time.sleep(2)
+                        if laporan.exists():
+                            with Image.open(laporan) as terminal:
+                                terminal.save(folder / "terminal.png")
                     break
         else:
             raise RuntimeError("Desktop belum terdeteksi")

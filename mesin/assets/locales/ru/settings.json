@@ -752,7 +752,7 @@
   "lang.search": "Поиск языков",
   "lang.ready": "ГОТОВЫ К ИСПОЛЬЗОВАНИЮ",
   "lang.notYet": "ЕЩЁ НЕ ПЕРЕВЕДЕНЫ",
-  "lang.notYetHint": "ArtemisOS ещё не переведена на язык «{name}». Форматы дат и чисел уже можно использовать через «Регион» ниже, а попросить перевод — на github.com/lordbasex/LordOS/issues.",
+  "lang.notYetHint": "ArtemisOS ещё не переведена на язык «{name}». Форматы дат и чисел уже можно использовать через «Регион» ниже, а попросить перевод — на github.com/hairift/ArtemisOS/issues.",
   "lang.none": "Подходящих языков нет.",
   "lang.count": {
     "one": "ArtemisOS доступна на {count} языке",

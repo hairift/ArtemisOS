@@ -345,7 +345,7 @@
   "check.private": "Raportul nu conține numele contului, e-mailul, nume de fișiere, linkuri sau parole.",
   "check.copy": "Copiază raportul",
   "check.copied": "Raport copiat",
-  "check.noBrowser": "Niciun browser web nu a deschis pagina. Raportul este copiat: deschideți github.com/lordbasex/LordOS/issues într-un browser și lipiți-l într-un nou raport despre un furnizor Cloud.",
+  "check.noBrowser": "Niciun browser web nu a deschis pagina. Raportul este copiat: deschideți github.com/hairift/ArtemisOS/issues într-un browser și lipiți-l într-un nou raport despre un furnizor Cloud.",
   "check.step.about": "Informații despre spațiu",
   "check.step.list": "Listează contul",
   "check.step.folder": "Creează un dosar de verificare",

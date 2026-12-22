@@ -327,7 +327,7 @@
   "check.private": "Raportissa ei ole tilin nimeä, sähköpostia, tiedostonimiä, linkkejä eikä salasanoja.",
   "check.copy": "Kopioi raportti",
   "check.copied": "Raportti kopioitu",
-  "check.noBrowser": "Mikään verkkoselain ei avannut sivua. Raportti on kopioitu: avaa github.com/lordbasex/LordOS/issues selaimessa ja liitä se uuteen pilvipalveluntarjoajan raporttiin.",
+  "check.noBrowser": "Mikään verkkoselain ei avannut sivua. Raportti on kopioitu: avaa github.com/hairift/ArtemisOS/issues selaimessa ja liitä se uuteen pilvipalveluntarjoajan raporttiin.",
   "check.step.about": "Tilatiedot",
   "check.step.list": "Listaa tili",
   "check.step.folder": "Luo tarkistuskansio",

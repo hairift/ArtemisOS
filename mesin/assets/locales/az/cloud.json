@@ -327,7 +327,7 @@
   "check.private": "Hesabatda hesab adı, e-poçt, fayl adları, keçidlər və ya parollar yoxdur.",
   "check.copy": "Hesabatı kopyala",
   "check.copied": "Hesabat kopyalandı",
-  "check.noBrowser": "Heç bir veb brauzer səhifəni açmadı. Hesabat kopyalandı: brauzerdə github.com/lordbasex/LordOS/issues ünvanını açın və onu yeni Bulud provayderi hesabatına yapışdırın.",
+  "check.noBrowser": "Heç bir veb brauzer səhifəni açmadı. Hesabat kopyalandı: brauzerdə github.com/hairift/ArtemisOS/issues ünvanını açın və onu yeni Bulud provayderi hesabatına yapışdırın.",
   "check.step.about": "Yer məlumatı",
   "check.step.list": "Hesabı sadala",
   "check.step.folder": "Yoxlama qovluğu yarat",

@@ -309,7 +309,7 @@
   "check.private": "Laporan ini tidak berisi nama akun, surel, nama berkas, tautan, atau kata sandi.",
   "check.copy": "Salin Laporan",
   "check.copied": "Laporan disalin",
-  "check.noBrowser": "Tidak ada peramban web yang membuka halaman. Laporan sudah disalin: buka github.com/lordbasex/LordOS/issues di peramban dan tempelkan ke laporan penyedia Cloud yang baru.",
+  "check.noBrowser": "Tidak ada peramban web yang membuka halaman. Laporan sudah disalin: buka github.com/hairift/ArtemisOS/issues di peramban dan tempelkan ke laporan penyedia Cloud yang baru.",
   "check.step.about": "Informasi ruang",
   "check.step.list": "Daftar isi akun",
   "check.step.folder": "Buat folder pemeriksaan",

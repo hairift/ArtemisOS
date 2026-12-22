@@ -327,7 +327,7 @@
   "check.private": "Het rapport bevat geen accountnaam, e-mailadres, bestandsnamen, links of wachtwoorden.",
   "check.copy": "Kopieer rapport",
   "check.copied": "Rapport gekopieerd",
-  "check.noBrowser": "Er heeft geen webbrowser de pagina geopend. Het rapport is gekopieerd: open github.com/lordbasex/LordOS/issues in een browser en plak het in een nieuw rapport over een cloudprovider.",
+  "check.noBrowser": "Er heeft geen webbrowser de pagina geopend. Het rapport is gekopieerd: open github.com/hairift/ArtemisOS/issues in een browser en plak het in een nieuw rapport over een cloudprovider.",
   "check.step.about": "Informatie over ruimte",
   "check.step.list": "Toon de inhoud van het account",
   "check.step.folder": "Maak een controlemap",

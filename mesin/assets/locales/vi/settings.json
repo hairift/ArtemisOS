@@ -738,7 +738,7 @@
   "lang.search": "Tìm ngôn ngữ",
   "lang.ready": "SẴN SÀNG SỬ DỤNG",
   "lang.notYet": "CHƯA ĐƯỢC DỊCH",
-  "lang.notYetHint": "ArtemisOS chưa được dịch sang {name}. Bạn đã có thể dùng định dạng ngày và số của ngôn ngữ đó qua mục Khu vực bên dưới, và yêu cầu ngôn ngữ này tại github.com/lordbasex/LordOS/issues.",
+  "lang.notYetHint": "ArtemisOS chưa được dịch sang {name}. Bạn đã có thể dùng định dạng ngày và số của ngôn ngữ đó qua mục Khu vực bên dưới, và yêu cầu ngôn ngữ này tại github.com/hairift/ArtemisOS/issues.",
   "lang.none": "Không có ngôn ngữ nào khớp.",
   "lang.count": {
     "other": "ArtemisOS có {count} ngôn ngữ"

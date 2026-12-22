@@ -745,7 +745,7 @@
   "lang.search": "Maghanap ng wika",
   "lang.ready": "HANDA NANG GAMITIN",
   "lang.notYet": "HINDI PA NAISASALIN",
-  "lang.notYetHint": "Hindi pa naisasalin ang ArtemisOS sa {name}. Magagamit mo na ang mga format ng petsa at numero nito gamit ang Rehiyon sa ibaba, at puwede mong hilingin ang wika sa github.com/lordbasex/LordOS/issues.",
+  "lang.notYetHint": "Hindi pa naisasalin ang ArtemisOS sa {name}. Magagamit mo na ang mga format ng petsa at numero nito gamit ang Rehiyon sa ibaba, at puwede mong hilingin ang wika sa github.com/hairift/ArtemisOS/issues.",
   "lang.none": "Walang wikang tumutugma.",
   "lang.count": {
     "one": "Nasa {count} wika ang ArtemisOS",

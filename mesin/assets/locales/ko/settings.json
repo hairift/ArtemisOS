@@ -738,7 +738,7 @@
   "lang.search": "언어 검색",
   "lang.ready": "사용 가능",
   "lang.notYet": "아직 번역되지 않음",
-  "lang.notYetHint": "LordOS는 아직 {name}(으)로 번역되지 않았습니다. 아래의 지역에서 날짜 및 숫자 형식은 이미 사용할 수 있으며, github.com/lordbasex/LordOS/issues에서 이 언어를 요청할 수 있습니다.",
+  "lang.notYetHint": "LordOS는 아직 {name}(으)로 번역되지 않았습니다. 아래의 지역에서 날짜 및 숫자 형식은 이미 사용할 수 있으며, github.com/hairift/ArtemisOS/issues에서 이 언어를 요청할 수 있습니다.",
   "lang.none": "일치하는 언어가 없습니다.",
   "lang.count": {
     "other": "LordOS는 {count}개 언어를 지원합니다"

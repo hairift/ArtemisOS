@@ -745,7 +745,7 @@
   "lang.search": "Tafuta lugha",
   "lang.ready": "TAYARI KUTUMIKA",
   "lang.notYet": "BADO HAIJATAFSIRIWA",
-  "lang.notYetHint": "ArtemisOS bado haijatafsiriwa kwa {name}. Tayari unaweza kutumia miundo yake ya tarehe na nambari kwa Eneo hapa chini, na uombe lugha hiyo kwenye github.com/lordbasex/LordOS/issues.",
+  "lang.notYetHint": "ArtemisOS bado haijatafsiriwa kwa {name}. Tayari unaweza kutumia miundo yake ya tarehe na nambari kwa Eneo hapa chini, na uombe lugha hiyo kwenye github.com/hairift/ArtemisOS/issues.",
   "lang.none": "Hakuna lugha inayolingana.",
   "lang.count": {
     "one": "ArtemisOS iko katika lugha {count}",

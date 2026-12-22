@@ -745,7 +745,7 @@
   "lang.search": "Zoek talen",
   "lang.ready": "KLAAR VOOR GEBRUIK",
   "lang.notYet": "NOG NIET VERTAALD",
-  "lang.notYetHint": "ArtemisOS is nog niet vertaald in {name}. Je kunt de datum- en getalnotaties al gebruiken via 'Regio' hieronder, en de taal aanvragen op github.com/lordbasex/LordOS/issues.",
+  "lang.notYetHint": "ArtemisOS is nog niet vertaald in {name}. Je kunt de datum- en getalnotaties al gebruiken via 'Regio' hieronder, en de taal aanvragen op github.com/hairift/ArtemisOS/issues.",
   "lang.none": "Geen taal gevonden.",
   "lang.count": {
     "one": "ArtemisOS is er in {count} taal",

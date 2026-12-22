@@ -327,7 +327,7 @@
   "check.private": "Der Bericht enthält keinen Kontonamen, keine E-Mail-Adresse, keine Dateinamen, Links oder Passwörter.",
   "check.copy": "Bericht kopieren",
   "check.copied": "Bericht kopiert",
-  "check.noBrowser": "Kein Webbrowser hat die Seite geöffnet. Der Bericht ist kopiert: Öffne github.com/lordbasex/LordOS/issues in einem Browser und füge ihn in einen neuen Bericht zu einem Cloud-Anbieter ein.",
+  "check.noBrowser": "Kein Webbrowser hat die Seite geöffnet. Der Bericht ist kopiert: Öffne github.com/hairift/ArtemisOS/issues in einem Browser und füge ihn in einen neuen Bericht zu einem Cloud-Anbieter ein.",
   "check.step.about": "Informationen zum Speicherplatz",
   "check.step.list": "Konto auflisten",
   "check.step.folder": "Prüfordner erstellen",

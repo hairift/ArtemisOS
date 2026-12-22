@@ -327,7 +327,7 @@
   "check.private": "A jelentés nem tartalmaz fióknevet, e-mail-címet, fájlneveket, hivatkozásokat vagy jelszavakat.",
   "check.copy": "Jelentés másolása",
   "check.copied": "Jelentés másolva",
-  "check.noBrowser": "Egyetlen webböngésző sem nyitotta meg az oldalt. A jelentés a vágólapra került: nyissa meg a github.com/lordbasex/LordOS/issues oldalt egy böngészőben, és illessze be egy új felhőszolgáltatói jelentésbe.",
+  "check.noBrowser": "Egyetlen webböngésző sem nyitotta meg az oldalt. A jelentés a vágólapra került: nyissa meg a github.com/hairift/ArtemisOS/issues oldalt egy böngészőben, és illessze be egy új felhőszolgáltatói jelentésbe.",
   "check.step.about": "Tárhelyadatok",
   "check.step.list": "A fiók listázása",
   "check.step.folder": "Ellenőrző mappa létrehozása",

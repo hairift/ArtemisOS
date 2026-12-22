@@ -327,7 +327,7 @@
   "check.private": "Raporda hesap adı, e-posta, dosya adı, bağlantı veya parola yoktur.",
   "check.copy": "Raporu Kopyala",
   "check.copied": "Rapor kopyalandı",
-  "check.noBrowser": "Sayfayı hiçbir web tarayıcısı açmadı. Rapor kopyalandı: bir tarayıcıda github.com/lordbasex/LordOS/issues adresini açın ve yeni bir Bulut sağlayıcı raporuna yapıştırın.",
+  "check.noBrowser": "Sayfayı hiçbir web tarayıcısı açmadı. Rapor kopyalandı: bir tarayıcıda github.com/hairift/ArtemisOS/issues adresini açın ve yeni bir Bulut sağlayıcı raporuna yapıştırın.",
   "check.step.about": "Alan bilgisi",
   "check.step.list": "Hesabı listele",
   "check.step.folder": "Bir denetim klasörü oluştur",

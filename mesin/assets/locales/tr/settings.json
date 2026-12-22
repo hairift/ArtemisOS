@@ -745,7 +745,7 @@
   "lang.search": "Dil ara",
   "lang.ready": "KULLANIMA HAZIR",
   "lang.notYet": "HENÜZ ÇEVRİLMEDİ",
-  "lang.notYetHint": "ArtemisOS henüz {name} diline çevrilmedi. Tarih ve sayı biçimlerini aşağıdaki Bölge ile şimdiden kullanabilir, dili github.com/lordbasex/LordOS/issues adresinden isteyebilirsiniz.",
+  "lang.notYetHint": "ArtemisOS henüz {name} diline çevrilmedi. Tarih ve sayı biçimlerini aşağıdaki Bölge ile şimdiden kullanabilir, dili github.com/hairift/ArtemisOS/issues adresinden isteyebilirsiniz.",
   "lang.none": "Eşleşen dil yok.",
   "lang.count": {
     "one": "ArtemisOS {count} dilde",

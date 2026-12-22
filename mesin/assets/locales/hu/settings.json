@@ -745,7 +745,7 @@
   "lang.search": "Nyelvek keresése",
   "lang.ready": "HASZNÁLATRA KÉSZ",
   "lang.notYet": "MÉG NINCS LEFORDÍTVA",
-  "lang.notYetHint": "A ArtemisOS még nincs lefordítva erre a nyelvre: {name}. A dátum- és számformátumait már most használhatja a lenti Régió beállítással, és a nyelvet a github.com/lordbasex/LordOS/issues oldalon kérheti.",
+  "lang.notYetHint": "A ArtemisOS még nincs lefordítva erre a nyelvre: {name}. A dátum- és számformátumait már most használhatja a lenti Régió beállítással, és a nyelvet a github.com/hairift/ArtemisOS/issues oldalon kérheti.",
   "lang.none": "Nincs megfelelő nyelv.",
   "lang.count": {
     "one": "A ArtemisOS {count} nyelven érhető el",

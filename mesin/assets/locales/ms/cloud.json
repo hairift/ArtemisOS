@@ -309,7 +309,7 @@
   "check.private": "Laporan tidak mengandungi nama akaun, e-mel, nama fail, pautan atau kata laluan.",
   "check.copy": "Salin Laporan",
   "check.copied": "Laporan disalin",
-  "check.noBrowser": "Tiada pelayar web membuka halaman. Laporan telah disalin: buka github.com/lordbasex/LordOS/issues dalam pelayar dan tampalnya ke dalam laporan pembekal Awan baharu.",
+  "check.noBrowser": "Tiada pelayar web membuka halaman. Laporan telah disalin: buka github.com/hairift/ArtemisOS/issues dalam pelayar dan tampalnya ke dalam laporan pembekal Awan baharu.",
   "check.step.about": "Maklumat ruang",
   "check.step.list": "Senaraikan akaun",
   "check.step.folder": "Buat folder semakan",

@@ -309,7 +309,7 @@
   "check.private": "报告中不含账户名称、电子邮件、文件名、链接或密码。",
   "check.copy": "拷贝报告",
   "check.copied": "报告已拷贝",
-  "check.noBrowser": "没有网页浏览器打开该页面。报告已拷贝：请在浏览器中打开 github.com/lordbasex/LordOS/issues，并将其粘贴到新的云服务商报告中。",
+  "check.noBrowser": "没有网页浏览器打开该页面。报告已拷贝：请在浏览器中打开 github.com/hairift/ArtemisOS/issues，并将其粘贴到新的云服务商报告中。",
   "check.step.about": "空间信息",
   "check.step.list": "列出账户内容",
   "check.step.folder": "创建检查文件夹",

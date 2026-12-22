@@ -752,7 +752,7 @@
   "lang.search": "Caută limbi",
   "lang.ready": "GATA DE UTILIZARE",
   "lang.notYet": "ÎNCĂ NETRADUSE",
-  "lang.notYetHint": "ArtemisOS nu este încă tradus în {name}. Puteți folosi deja formatele de dată și numere ale acesteia cu Regiune, mai jos, și puteți cere limba la github.com/lordbasex/LordOS/issues.",
+  "lang.notYetHint": "ArtemisOS nu este încă tradus în {name}. Puteți folosi deja formatele de dată și numere ale acesteia cu Regiune, mai jos, și puteți cere limba la github.com/hairift/ArtemisOS/issues.",
   "lang.none": "Nicio limbă nu se potrivește.",
   "lang.count": {
     "one": "ArtemisOS este în {count} limbă",

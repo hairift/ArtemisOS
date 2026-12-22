@@ -745,7 +745,7 @@
   "lang.search": "زبانیں تلاش کریں",
   "lang.ready": "استعمال کے لیے تیار",
   "lang.notYet": "ابھی ترجمہ نہیں ہوا",
-  "lang.notYetHint": "ArtemisOS کا ابھی {name} میں ترجمہ نہیں ہوا۔ آپ نیچے علاقہ کے ذریعے اس کے تاریخ اور اعداد کے فارمیٹس ابھی سے استعمال کر سکتے ہیں، اور github.com/lordbasex/LordOS/issues پر اس زبان کی درخواست کر سکتے ہیں۔",
+  "lang.notYetHint": "ArtemisOS کا ابھی {name} میں ترجمہ نہیں ہوا۔ آپ نیچے علاقہ کے ذریعے اس کے تاریخ اور اعداد کے فارمیٹس ابھی سے استعمال کر سکتے ہیں، اور github.com/hairift/ArtemisOS/issues پر اس زبان کی درخواست کر سکتے ہیں۔",
   "lang.none": "کوئی زبان میل نہیں کھاتی۔",
   "lang.count": {
     "one": "ArtemisOS {count} زبان میں ہے",

@@ -738,7 +738,7 @@
   "lang.search": "Cari bahasa",
   "lang.ready": "SEDIA DIGUNAKAN",
   "lang.notYet": "BELUM DITERJEMAH",
-  "lang.notYetHint": "ArtemisOS belum diterjemah ke dalam {name}. Anda sudah boleh menggunakan format tarikh dan nombornya dengan Rantau di bawah, dan memohon bahasa ini di github.com/lordbasex/LordOS/issues.",
+  "lang.notYetHint": "ArtemisOS belum diterjemah ke dalam {name}. Anda sudah boleh menggunakan format tarikh dan nombornya dengan Rantau di bawah, dan memohon bahasa ini di github.com/hairift/ArtemisOS/issues.",
   "lang.none": "Tiada bahasa yang sepadan.",
   "lang.count": {
     "other": "ArtemisOS tersedia dalam {count} bahasa"

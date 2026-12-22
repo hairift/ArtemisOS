@@ -309,7 +309,7 @@
   "check.private": "報告中不包含帳號名稱、電子郵件、檔案名稱、連結或密碼。",
   "check.copy": "拷貝報告",
   "check.copied": "已拷貝報告",
-  "check.noBrowser": "沒有網頁瀏覽器開啟該頁面。報告已拷貝：請在瀏覽器中開啟 github.com/lordbasex/LordOS/issues，並將它貼到新的雲端服務供應商報告中。",
+  "check.noBrowser": "沒有網頁瀏覽器開啟該頁面。報告已拷貝：請在瀏覽器中開啟 github.com/hairift/ArtemisOS/issues，並將它貼到新的雲端服務供應商報告中。",
   "check.step.about": "空間資訊",
   "check.step.list": "列出帳號內容",
   "check.step.folder": "建立檢查資料夾",

@@ -327,7 +327,7 @@
   "check.private": "Walang pangalan ng account, email, pangalan ng file, link o password ang ulat.",
   "check.copy": "Kopyahin ang Ulat",
   "check.copied": "Nakopya ang ulat",
-  "check.noBrowser": "Walang web browser na nagbukas ng pahina. Nakopya na ang ulat: buksan ang github.com/lordbasex/LordOS/issues sa isang browser at i-paste ito sa isang bagong ulat ng Cloud provider.",
+  "check.noBrowser": "Walang web browser na nagbukas ng pahina. Nakopya na ang ulat: buksan ang github.com/hairift/ArtemisOS/issues sa isang browser at i-paste ito sa isang bagong ulat ng Cloud provider.",
   "check.step.about": "Impormasyon sa espasyo",
   "check.step.list": "Ilista ang account",
   "check.step.folder": "Gumawa ng folder para sa pagsusuri",

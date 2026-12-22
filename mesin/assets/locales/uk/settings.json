@@ -752,7 +752,7 @@
   "lang.search": "Пошук мов",
   "lang.ready": "ГОТОВІ ДО ВИКОРИСТАННЯ",
   "lang.notYet": "ЩЕ НЕ ПЕРЕКЛАДЕНО",
-  "lang.notYetHint": "ArtemisOS ще не перекладено мовою «{name}». Формати дат і чисел уже можна використовувати через «Регіон» нижче, а попросити переклад — на github.com/lordbasex/LordOS/issues.",
+  "lang.notYetHint": "ArtemisOS ще не перекладено мовою «{name}». Формати дат і чисел уже можна використовувати через «Регіон» нижче, а попросити переклад — на github.com/hairift/ArtemisOS/issues.",
   "lang.none": "Немає відповідних мов.",
   "lang.count": {
     "one": "ArtemisOS доступна {count} мовою",
