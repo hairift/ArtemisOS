@@ -22,7 +22,7 @@ jobs:
         run: |
           [[ "$NOMOR" =~ ^[0-9]+$ ]]
           gh api "repos/$GITHUB_REPOSITORY/actions/runs/$NOMOR" | jq -e '.conclusion=="success" and .head_branch=="main" and .event=="workflow_dispatch" and .path==".github/workflows/media.yml"'
-          test "$(gh release view v0.3.0-beta -R "$GITHUB_REPOSITORY" --json isDraft -q .isDraft)" = true
+          test "$(gh release view v0.3.1-beta -R "$GITHUB_REPOSITORY" --json isDraft -q .isDraft)" = true
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
@@ -39,10 +39,10 @@ jobs:
             berkas=(*pi5.img.xz paket-pi5.tsv)
             xz -t "${berkas[0]}"
           else
-            mv -- *"$JENIS".deb "artemisos_0.3.0-beta1_$JENIS.deb"
+            mv -- *"$JENIS".deb "artemisos_0.3.1-beta1_$JENIS.deb"
             berkas=(*"$JENIS".iso *"$JENIS".deb "paket-$JENIS.tsv")
             if [ "$JENIS" = amd64 ]; then berkas+=(*amd64.ova); fi
             dpkg-deb --info *deb
           fi
           sha256sum "${berkas[@]}" > "SHA256SUMS-$JENIS"
-          gh release upload v0.3.0-beta -R "$GITHUB_REPOSITORY" "${berkas[@]}" "SHA256SUMS-$JENIS"
+          gh release upload v0.3.1-beta -R "$GITHUB_REPOSITORY" "${berkas[@]}" "SHA256SUMS-$JENIS"

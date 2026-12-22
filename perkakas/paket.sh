@@ -2,7 +2,7 @@
 # Jalankan dari akar proyek setelah kompilasi Linux.
 set -euo pipefail
 source perkakas/pendamping.sh
-nama=ArtemisOS-0.3.0-beta-linux-amd64
+nama=ArtemisOS-0.3.1-beta-linux-amd64
 [ "$(uname -m)" = x86_64 ]
 mkdir -p hasil
 ruang=$(mktemp -d)

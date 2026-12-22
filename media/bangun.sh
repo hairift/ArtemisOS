@@ -16,7 +16,7 @@ apt-get install -y "${pustaka[@]}" --no-install-recommends build-essential pkg-c
 cd /mesin
 make -s -C server SESSIOND=0 -j3 build/lord-server
 rakit_pendamping .
-versi=0.3.0~beta1
+versi=0.3.1~beta1
 tujuan=/paket/usr/lib/artemisos
 mkdir -p "$tujuan"/{themes,bin} /paket/DEBIAN /paket/usr/share/doc/artemisos
 strip -o "$tujuan/bin/lord-server" server/build/lord-server
@@ -61,7 +61,7 @@ echo '{"schema":9,"theme":"artemis","language":"id","desktopChosen":true,"welcom
 mkdir -p /sistem/home/pengguna/{Dokumen,Unduhan,Musik,Gambar,Video,Publik,Templat}
 cp -r /sistem/etc/xdg/fastfetch /sistem/home/pengguna/.config/
 chroot /sistem runuser -u pengguna -- fastfetch --pipe true >/tmp/laporan-sistem
-grep -F 'ArtemisOS  0.3.0 beta' /tmp/laporan-sistem
+grep -F 'ArtemisOS  0.3.1 beta' /tmp/laporan-sistem
 chroot /sistem chown -R pengguna:pengguna /home/pengguna
 umount /sistem/dev /sistem/proc
 chroot /sistem dpkg-query -W -f='${binary:Package}\t${Version}\t${source:Package}\t${source:Version}\n' >"/keluaran/paket-$arsitektur.tsv"
@@ -101,9 +101,9 @@ mksquashfs /sistem /citra/live/filesystem.squashfs -comp zstd -noappend -no-prog
 cat >/citra/boot/grub/grub.cfg <<'EOF'
 set timeout=3
 set default=0
-menuentry 'ArtemisOS 0.3.0 Beta | Rinjani' {
+menuentry 'ArtemisOS 0.3.1 Beta | Rinjani' {
   linux /live/linux boot=live components quiet console=tty0
   initrd /live/initrd
 }
 EOF
-grub-mkrescue -o "/keluaran/ArtemisOS-0.3.0-beta-$arsitektur.iso" /citra -- -volid ARTEMIS_LIVE
+grub-mkrescue -o "/keluaran/ArtemisOS-0.3.1-beta-$arsitektur.iso" /citra -- -volid ARTEMIS_LIVE

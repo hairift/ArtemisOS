@@ -1,4 +1,4 @@
-# Panduan ArtemisOS 0.3.0-beta
+# Panduan ArtemisOS 0.3.1-beta
 
 ## Menyiapkan Linux
 
@@ -46,6 +46,8 @@ Buka Pengaturan lalu pilih latar. Rinjani menampilkan hutan dan pegunungan, Orbi
 Untuk menggambar ulang aset, gunakan Node.js dengan pustaka `sharp` yang dapat dimuat melalui `require`. Jalankan `node perkakas/ikon.cjs` dan `node perkakas/lanskap.cjs` dari akar proyek. PNG dan JPEG siap pakai sudah disertakan.
 
 ## Fastfetch
+
+Gambar Nara disesuaikan menjadi 35 kolom dan 16 baris agar informasi sistem tetap sejajar. [ASCII ukuran asli](mesin/assets/fastfetch/nara.txt) juga tersedia.
 
 Buka Terminal dan ketik `fastfetch`. Media langsung menyertakan program dan konfigurasi Nara. Pada pratinjau dalam jendela, pasang `fastfetch` di Linux induk terlebih dahulu, misalnya dengan `sudo apt install fastfetch` pada Debian 13. Profil sementara memakai konfigurasi sendiri. Jika konfigurasi pribadi di komputer induk lebih dahulu dimuat, jalankan dari akar paket dengan `fastfetch --config mesin/assets/fastfetch/config.jsonc`. Perlebar Terminal bila informasi perangkat terlipat ke baris berikutnya.
 

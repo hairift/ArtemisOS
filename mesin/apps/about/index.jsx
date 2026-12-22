@@ -71,7 +71,7 @@ export default function About() {
   const info = useSystemInfo(5000);
   const st = useServerStats(2000);
   const cpu = info.cpu.replace(/\(R\)|\(TM\)|CPU|Processor/g, '').replace(/ Rev [\d.]+$/, '').replace(/\s+/g, ' ').trim();
-  const ver = { version: "0.3.0", channel: "beta", build: "Mesin " + lordosVersion(info).version };
+  const ver = { version: "0.3.1", channel: "beta", build: "Mesin " + lordosVersion(info).version };
   const code = useMemo(() => codeStatus(), []);
   const caseId = useMemo(() => { try { return lord.fan.caseConfig(); } catch (e) { return null; } }, []);
   const cs = CODE[code.refused?.length ? 'invalid' : code.state] || CODE.development;

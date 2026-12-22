@@ -67,12 +67,13 @@ uji('Semua jenis folder memiliki PNG dan pemetaan Indonesia yang sesuai',async()
   }
 })
 
-uji('Konfigurasi Fastfetch memuat Nara dan ASCII selebar paling banyak 38 kolom',()=>{
+uji('Konfigurasi Fastfetch memuat Nara dan ASCII berukuran 35 kolom dan 16 baris',()=>{
   const {logo,modules:bagian}=data('assets/fastfetch/config.jsonc')
   periksa.equal(logo.type,'data')
   const baris=logo.source.replace(/\$\d/g,'').split('\n')
-  periksa.ok(baris.length>=15)
-  for(const teks of baris)periksa.match(teks,/^[ -~]{1,38}$/)
+  periksa.equal(baris.length,16)
+  periksa.equal(Math.max(...baris.map(teks=>teks.length)),35)
+  for(const teks of baris)periksa.match(teks,/^[ -~]{1,35}$/)
   periksa.match(bagian[0].format,/ArtemisOS.*Nara/)
   for(const jenis of ['cpu','memory','disk'])periksa.ok(bagian.some(b=>b.type===jenis))
 })

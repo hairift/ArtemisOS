@@ -24,12 +24,12 @@ jobs:
             cd hasil
             sha256sum -c SHA256SUMS-pratinjau
             tar -xzf *.tar.gz -C /tmp
-            cd /tmp/ArtemisOS-0.3.0-beta-linux-amd64
+            cd /tmp/ArtemisOS-0.3.1-beta-linux-amd64
             runuser -u nobody -- xvfb-run -a python3 perkakas/pratinjau.py --jendela --uji
           '
       - name: Simpan paket teruji di draf
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          test "$(gh release view v0.3.0-beta --json isDraft -q .isDraft)" = true
-          gh release upload v0.3.0-beta --clobber hasil/*.tar.gz hasil/SHA256SUMS-pratinjau
+          test "$(gh release view v0.3.1-beta --json isDraft -q .isDraft)" = true
+          gh release upload v0.3.1-beta --clobber hasil/*.tar.gz hasil/SHA256SUMS-pratinjau

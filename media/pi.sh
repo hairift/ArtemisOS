@@ -49,7 +49,7 @@ mkdir "$firmware"
 truncate -s 3584M /akar.ext4
 mkfs.ext4 -q -F -d /sistem -L ARTEMIS_ROOT /akar.ext4
 e2fsck -fn /akar.ext4
-citra=/keluaran/ArtemisOS-0.3.0-beta-pi5.img
+citra=/keluaran/ArtemisOS-0.3.1-beta-pi5.img
 truncate -s 4100M "$citra"
 printf 'label: dos\nstart=8192,size=1048576,type=c,bootable\nstart=1056768,type=83\n' | sfdisk "$citra"
 dd if=/boot.fat of="$citra" bs=1M seek=4 conv=notrunc,sparse status=none

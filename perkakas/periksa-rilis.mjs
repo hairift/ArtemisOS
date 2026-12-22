@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto'
 
 const github = (...argumen) => execFileSync('gh',argumen,{encoding:'utf8'})
 const proyek = 'hairift/ArtemisOS'
-const rilis = JSON.parse(github('release','view','v0.3.0-beta','-R',proyek,'--json','assets,isDraft'))
+const rilis = JSON.parse(github('release','view','v0.3.1-beta','-R',proyek,'--json','assets,isDraft'))
 const aset = new Map(rilis.assets.map(berkas=>[berkas.name,berkas]))
 const diperiksa = new Set()
 for(const [nama,berkas] of aset){
