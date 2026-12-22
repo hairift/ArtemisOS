@@ -43,6 +43,8 @@ const rgba = (hex, a) => { const n = parseInt(hex.slice(1), 16); return `rgba(${
 // kind: a special folder's (folderkinds.js): its glyph on the folder's front, in a darker shade of the folder
 export function FolderGlyph({ size: s, special, tint, kind }) {
   const t = /^#[0-9a-f]{6}$/i.test(tint || '') ? tint : null;
+  // Label warna dan simbol pilihan pengguna tetap diutamakan.
+  if (!t && !special) return <Image src={'asset:map/' + (kind || 'biasa') + '.png'} style={{width:s,height:s,objectFit:'contain'}} />;
   const tab = t ? mix(t, 0, 0.12) : '#2f8cf0', top = t ? mix(t, 255, 0.45) : '#8fd0ff', bottom = t || '#3c9cff';
   const g = kind && !special ? Math.round(s * 0.44) : 0;
   const px = g >= 7 ? folderGlyphPixels(kind, g, t ? rgba(mix(t, 0, 0.55), 0.6) : 'rgba(12,74,156,0.55)') : null;

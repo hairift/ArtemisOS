@@ -1,5 +1,5 @@
 {
-  "about": "Apie LordOS",
+  "about": "Apie ArtemisOS",
   "appabout": "Apie programą",
   "backup": "Atsarginės kopijos",
   "calculator": "Skaičiuotuvas",
@@ -15,8 +15,8 @@
   "fonts": "Šriftai",
   "forcequit": "Priverstinis išjungimas",
   "help": "Žinynas",
-  "imager": "LordOS Imager",
-  "installer": "Įdiegti LordOS",
+  "imager": "ArtemisOS Imager",
+  "installer": "Įdiegti ArtemisOS",
   "logs": "Žurnalai",
   "machines": "Virtualios mašinos",
   "mail": "Paštas",
@@ -36,6 +36,6 @@
   "sysprobe": "Smėlio dėžės patikra",
   "terminal": "Terminalas",
   "databases": "Duomenų bazės",
-  "studio": "LordOS Studio",
+  "studio": "ArtemisOS Studio",
   "androidstart": "Android programos"
 }

@@ -1,9 +1,9 @@
 {
   "isolated": "Chạy cô lập, trong tiến trình riêng",
   "linux": "Ứng dụng Linux",
-  "lordos": "Ứng dụng LordOS",
+  "lordos": "Ứng dụng ArtemisOS",
   "package": "Ứng dụng đã cài (.lpk)",
-  "system": "Ứng dụng hệ thống — một phần của LordOS, được xác minh cùng LordOS",
+  "system": "Ứng dụng hệ thống — một phần của ArtemisOS, được xác minh cùng ArtemisOS",
   "title": "Giới thiệu {app}",
   "version": "Phiên bản {v}"
 }

@@ -8,12 +8,12 @@
   "channelBeta": "Бета",
   "channelDev": "Розробка",
   "channelRc": "Кандидат у випуск",
-  "codeDevNote": "Збірка для розробки: системний код не підписано LordOS.",
+  "codeDevNote": "Збірка для розробки: системний код не підписано ArtemisOS.",
   "codeDevelopment": "Збірка для розробки",
   "codeInvalid": "Змінено — не завантажено",
   "codeLabel": "Системний код",
   "codeVerified": "Перевірено",
-  "codeVerifiedNote": "Підписано LordOS · компонентів: {count}",
+  "codeVerifiedNote": "Підписано ArtemisOS · компонентів: {count}",
   "cpu": "Процесор",
   "cpuUnknown": "Невідомо",
   "cpuValue": {
@@ -22,7 +22,7 @@
     "many": "{cpu} · {count} ядер"
   },
   "credits": "Визначення країни за IP у Моніторі: DB-IP Lite Country, © db-ip.com, CC BY 4.0. Мапа: Natural Earth (суспільне надбання). Міста погоди: GeoNames, © geonames.org, CC BY 4.0.",
-  "creditsAndroid": "Образ Android у LordOS створено на основі LineageOS та Android Open Source Project.",
+  "creditsAndroid": "Образ Android у ArtemisOS створено на основі LineageOS та Android Open Source Project.",
   "display": "Дисплей",
   "engine": "Рушій інтерфейсу",
   "host": "Комп’ютер",
@@ -48,5 +48,5 @@
   "versionChannel": "Версія {v} · {channel}",
   "case": "Корпус",
   "caseArgonV5": "Argon ONE V5",
-  "trademarks": "Назви продуктів і логотипи є торговельними марками відповідних власників; LordOS не пов’язана з ними й не схвалена ними. Логотипи завантажуються лише на запит, із сайту кожного власника, і показуються лише на цьому комп’ютері."
+  "trademarks": "Назви продуктів і логотипи є торговельними марками відповідних власників; ArtemisOS не пов’язана з ними й не схвалена ними. Логотипи завантажуються лише на запит, із сайту кожного власника, і показуються лише на цьому комп’ютері."
 }

@@ -28,12 +28,15 @@ with tempfile.TemporaryDirectory() as ruang:
     rumah = direktori / "rumah"
     konfigurasi = rumah / ".config/lordos"
     konfigurasi.mkdir(parents=True)
+    import shutil
+    shutil.copytree(akar / "assets/fastfetch", rumah / ".config/fastfetch")
     (konfigurasi / "settings.json").write_text(json.dumps(dict(schema=9, desktopChosen=True, language="id", theme="artemis", welcomeShown=True, dockMagnify=interaktif)))
     for nama in ("Dokumen", "Gambar", "Musik", "Unduhan", "Video"):
         (rumah / nama).mkdir()
     lingkungan = dict(os.environ, HOME=str(rumah), XDG_RUNTIME_DIR=ruang, LORD_GPU="0", LORD_HEADLESS_DRAW="1")
     for nama in ("DISPLAY", "WAYLAND_DISPLAY", "DBUS_SESSION_BUS_ADDRESS", "XDG_CONFIG_HOME", "XDG_DATA_HOME"):
         lingkungan.pop(nama, None)
+    lingkungan["XDG_CONFIG_HOME"] = str(rumah / ".config")
     proses = subprocess.Popen(["./build/lord-server-test", "--headless", ukuran, "--test-hooks", "--theme",
                                str(akar / "themes/artemis/theme.bundle.js")], cwd=akar / "server", env=lingkungan)
     def kirim(perintah):

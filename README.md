@@ -1,23 +1,23 @@
 <p align="center"><img src="panduan/logo.svg" width="108" alt="Lambang ArtemisOS"></p>
 <h1 align="center">ArtemisOS</h1>
 <p align="center">
-  <a href="https://github.com/hairift/ArtemisOS/releases/tag/v0.2.1-beta"><img alt="Versi 0.2.1 beta" src="https://img.shields.io/badge/versi-0.2.1--beta-15635f"></a>
+  <a href="https://github.com/hairift/ArtemisOS/releases/tag/v0.3.0-beta"><img alt="Versi 0.3.0 beta" src="https://img.shields.io/badge/versi-0.3.0--beta-15635f"></a>
   <img alt="Linux AMD64 dan ARM64" src="https://img.shields.io/badge/Linux-amd64%20%7C%20arm64-233d43">
   <a href="LICENSE"><img alt="Lisensi MIT" src="https://img.shields.io/badge/lisensi-MIT-b66a35"></a>
 </p>
 
-ArtemisOS adalah desktop Linux berbahasa Indonesia yang dikembangkan dari [LordOS](https://github.com/lordbasex/LordOS). Pada edisi **Selat Senja**, bilah menu mengikuti jendela aktif, peluncur menempatkan aplikasi di tepi bawah layar, dan penghitung waktu fokus tetap terlihat di sudut meja kerja.
+ArtemisOS adalah desktop Linux berbahasa Indonesia berbasis Debian 13. Edisi **Rinjani** menghadirkan logo Nara, 43 ikon aplikasi dan sistem, folder bergambar, kalender mingguan dan pengatur waktu fokus.
 
-![Hasil boot ISO AMD64 di QEMU dengan latar Selat Senja dan Waktu fokus](panduan/langsung.png)
+![Hasil boot ISO AMD64 di QEMU dengan latar Rinjani dan Waktu fokus](panduan/langsung.png)
 
 ## Kode sumber
 
 Kode kompositor tersedia langsung di [mesin/server/src/main.c](mesin/server/src/main.c). Buka [Makefile](mesin/server/Makefile) untuk melihat target kompilasinya. Sumber lain mencakup [aplikasi desktop](mesin/apps), [mesin antarmuka](mesin/runtime), [penulis citra dalam Rust](mesin/desktop/imager/core/src) dan [tema ArtemisOS](artemis). Lihat [panduan kompilasi](PANDUAN.md) untuk membangun dari satu klona.
 
 <details>
-<summary>Isi direktori mesin pada versi 0.2.1-beta</summary>
+<summary>Isi direktori mesin pada versi 0.3.0-beta</summary>
 
-Direktori ini memuat 10.926 berkas termasuk pengujian, aset, pustaka dan dokumentasi. Jalankan `node perkakas/inventaris.mjs` untuk menghitung ulang dari indeks Git.
+Direktori ini memuat 10.941 berkas termasuk pengujian, aset, pustaka dan dokumentasi. Jalankan `node perkakas/inventaris.mjs` untuk menghitung ulang dari indeks Git.
 
 | Jenis berkas | Jumlah | Contoh |
 | --- | ---: | --- |
@@ -51,8 +51,8 @@ Gunakan Linux AMD64 dengan glibc 2.41 atau lebih baru, Python 3, Tk, Pillow, X11
 
 ```bash
 sha256sum -c SHA256SUMS-pratinjau
-tar -xzf ArtemisOS-0.2.1-beta-linux-amd64.tar.gz
-cd ArtemisOS-0.2.1-beta-linux-amd64
+tar -xzf ArtemisOS-0.3.0-beta-linux-amd64.tar.gz
+cd ArtemisOS-0.3.0-beta-linux-amd64
 python3 perkakas/pratinjau.py --jendela
 ```
 
@@ -60,14 +60,29 @@ python3 perkakas/pratinjau.py --jendela
 
 ## Menjelajahi desktop
 
-- Klik **Mulai** untuk bekerja selama 25 menit. Jeda, lanjutkan, atau atur ulang sesuai kebutuhan. Klik kanan latar untuk menyembunyikan penghitung tanpa menghentikannya.
+- Klik **Mulai** untuk bekerja selama 25 menit. Jeda, lanjutkan, atau atur ulang sesuai kebutuhan. Setelah pemberitahuan muncul, pilih **Rehat 5 mnt**. Klik tanggal untuk membuka Kalender. Klik kanan latar untuk menyembunyikan widget.
 - Klik ikon empat kotak untuk mencari aplikasi. Seret ikon ke bilah bawah untuk menyematkannya.
 - Buka **Berkas** untuk menelusuri folder. Gunakan **Pengaturan** untuk mengubah tampilan, ukuran ikon, dan posisi bilah.
-- Ikon Pendar memakai garis gading dengan dasar berwarna. Plus Jakarta Sans digunakan untuk angka waktu dan menu, Inter untuk teks antarmuka, serta JetBrains Mono untuk terminal.
+- Folder khusus memiliki warna dan tanda sendiri. Plus Jakarta Sans digunakan untuk angka waktu dan menu, Inter untuk teks antarmuka, serta JetBrains Mono untuk terminal.
 
 ![Pengelola Berkas dari sesi uji ArtemisOS](panduan/berkas.png)
 
+## Galeri edisi Rinjani
+
+![Ikon aplikasi, sistem dan folder](panduan/ikon.png)
+
+| Rinjani | Orbit |
+| --- | --- |
+| ![Rinjani](artemis/assets/rinjani-mini.jpg) | ![Orbit](artemis/assets/orbit-mini.jpg) |
+| **Arus** | **Rona** |
+| ![Arus](artemis/assets/arus-mini.jpg) | ![Rona](artemis/assets/rona-mini.jpg) |
+
+Keempat latar baru beresolusi 3840 × 2160. Selat Senja dan koleksi bawaan tanpa merek lama juga tersedia di Pengaturan.
+
 ## Kenalan dengan Nara
+
+Ketik `fastfetch` di Terminal media langsung untuk melihat Nara dalam seni ASCII bersama informasi sistem. Untuk pratinjau di dalam jendela, ikuti [panduan Fastfetch](PANDUAN.md#fastfetch).
+
 
 <p align="center">
   <img src="mesin/assets/mascot/nara-sapa.png" width="150" alt="Nara menyapa">
@@ -86,7 +101,7 @@ Buka **Bantuan** di bilah menu. Ada 46 artikel tentang penggunaan desktop, aplik
 
 ![Pencarian dan daftar topik dalam aplikasi Bantuan](panduan/bantuan.png)
 
-## Hasil pengujian
+## Hasil pengujian 0.2.1-beta
 
 | Media | Pemeriksaan |
 | --- | --- |
@@ -97,6 +112,6 @@ Buka **Bantuan** di bilah menu. Ada 46 artikel tentang penggunaan desktop, aplik
 
 ## Cakupan rilis
 
-ArtemisOS 0.2.1-beta menggunakan kompositor Wayland, SDK dan aplikasi dari satu revisi LordOS. Seluruh sumber mesin disertakan dalam repositori. Satu klona sudah mencakup [kompositor C](mesin/server/src), [aplikasi](mesin/apps), [SDK](mesin/sdk), [lingkungan eksekusi](mesin/runtime), [tema](mesin/themes), [perkakas](mesin/tools) dan [pengujian mesin](mesin/server/tests). Identitas pihak ketiga, penamaan internal serta sebagian teks dan tampilan aplikasi hulu tetap dipertahankan. Media langsung menjalankan sesi desktop minimal. Pemasangan permanen, integrasi semua layanan, dan kompatibilitas perangkat fisik belum diverifikasi.
+ArtemisOS 0.3.0-beta menggunakan kompositor Wayland, SDK dan aplikasi dari [mesin hulu yang tercatat di atribusi](LISENSI.md). Seluruh sumber mesin disertakan dalam repositori. Satu klona sudah mencakup [kompositor C](mesin/server/src), [aplikasi](mesin/apps), [SDK](mesin/sdk), [lingkungan eksekusi](mesin/runtime), [tema](mesin/themes), [perkakas](mesin/tools) dan [pengujian mesin](mesin/server/tests). Identitas pihak ketiga, penamaan internal serta sebagian teks dan tampilan aplikasi hulu tetap dipertahankan. Media langsung menjalankan sesi desktop minimal. Pemasangan permanen, integrasi semua layanan, dan kompatibilitas perangkat fisik belum diverifikasi.
 
 Laporkan masalah di [pelacak masalah](https://github.com/hairift/ArtemisOS/issues) dengan versi Linux, langkah reproduksi, hasil yang diharapkan dan hasil aktual. Hapus informasi pribadi dari log dan gambar.

@@ -8,12 +8,12 @@
   "channelBeta": "Beta",
   "channelDev": "Entwicklung",
   "channelRc": "Release Candidate",
-  "codeDevNote": "Entwicklungsversion: Der Systemcode ist nicht von LordOS signiert.",
+  "codeDevNote": "Entwicklungsversion: Der Systemcode ist nicht von ArtemisOS signiert.",
   "codeDevelopment": "Entwicklungsversion",
   "codeInvalid": "Verändert – nicht geladen",
   "codeLabel": "Systemcode",
   "codeVerified": "Überprüft",
-  "codeVerifiedNote": "Von LordOS signiert · {count} Komponenten",
+  "codeVerifiedNote": "Von ArtemisOS signiert · {count} Komponenten",
   "cpu": "Prozessor",
   "cpuUnknown": "Unbekannt",
   "cpuValue": {
@@ -21,7 +21,7 @@
     "other": "{cpu} · {count} Kerne"
   },
   "credits": "IP-zu-Land in Monitor: DB-IP Lite Country, © db-ip.com, CC BY 4.0. Karte: Natural Earth (gemeinfrei). Städte fürs Wetter: GeoNames, © geonames.org, CC BY 4.0.",
-  "creditsAndroid": "Das Android-Image von LordOS basiert auf LineageOS und dem Android Open Source Project.",
+  "creditsAndroid": "Das Android-Image von ArtemisOS basiert auf LineageOS und dem Android Open Source Project.",
   "display": "Bildschirm",
   "engine": "UI-Engine",
   "host": "Computer",
@@ -46,5 +46,5 @@
   "versionChannel": "Version {v} · {channel}",
   "case": "Gehäuse",
   "caseArgonV5": "Argon ONE V5",
-  "trademarks": "Produktnamen und Logos sind Marken ihrer jeweiligen Inhaber; LordOS ist weder mit ihnen verbunden noch von ihnen unterstützt. Logos werden nur auf Wunsch von der Website des jeweiligen Inhabers heruntergeladen und auf diesem Computer angezeigt."
+  "trademarks": "Produktnamen und Logos sind Marken ihrer jeweiligen Inhaber; ArtemisOS ist weder mit ihnen verbunden noch von ihnen unterstützt. Logos werden nur auf Wunsch von der Website des jeweiligen Inhabers heruntergeladen und auf diesem Computer angezeigt."
 }

@@ -14,10 +14,11 @@ apt-get update -qq
 apt-get install -y --no-install-recommends build-essential pkg-config libxkbcommon-dev libwayland-dev libwayland-bin wayland-protocols libcrypt-dev libxcb1-dev ca-certificates debootstrap squashfs-tools xorriso grub-common $grub mtools dosfstools python3 xz-utils
 cd /mesin
 make -s -C server SESSIOND=0 -j3 build/lord-server
-versi=0.2.1~beta1
+versi=0.3.0~beta1
 tujuan=/paket/usr/lib/artemisos
 mkdir -p "$tujuan"/{themes,bin} /paket/DEBIAN /paket/usr/share/doc/artemisos
 strip -o "$tujuan/bin/lord-server" server/build/lord-server
+install -Dm644 assets/fastfetch/config.jsonc /paket/etc/xdg/fastfetch/config.jsonc
 cp -r assets code-manifest.json code-manifest.d "$tujuan/"
 cp -r themes/artemis "$tujuan/themes/"
 cp /lisensi /paket/usr/share/doc/artemisos/copyright
@@ -31,8 +32,8 @@ Package: artemisos
 Version: $versi
 Architecture: $arsitektur
 Maintainer: hairift <241956281+hairift@users.noreply.github.com>
-Depends: libc6 (>= 2.41), libwayland-server0, libwayland-client0, libxkbcommon0, xkb-data, libcrypt1
-Description: Desktop ArtemisOS dengan tema Selat Senja
+Depends: libc6 (>= 2.41), libwayland-server0, libwayland-client0, libxkbcommon0, xkb-data, libcrypt1, fastfetch
+Description: Desktop ArtemisOS dengan tema Rinjani
  Kompositor dan aplikasi untuk sesi langsung ArtemisOS.
 EOF
 paket="artemisos_${versi}_${arsitektur}.deb"
@@ -51,13 +52,17 @@ update-initramfs -u -k all
 apt-get clean
 rm /tmp/desktop.deb
 "
+mkdir -p /sistem/home/pengguna/.config/lordos
+echo '{"schema":9,"theme":"artemis","language":"id","desktopChosen":true,"welcomeShown":true}' >/sistem/home/pengguna/.config/lordos/settings.json
+mkdir -p /sistem/home/pengguna/{Dokumen,Unduhan,Musik,Gambar,Video,Publik,Templat}
+cp -r /sistem/etc/xdg/fastfetch /sistem/home/pengguna/.config/
+chroot /sistem runuser -u pengguna -- fastfetch --pipe true >/tmp/laporan-sistem
+grep -F 'ArtemisOS  0.3.0 beta' /tmp/laporan-sistem
+chroot /sistem chown -R pengguna:pengguna /home/pengguna
 umount /sistem/dev /sistem/proc
 chroot /sistem dpkg-query -W -f='${binary:Package}\t${Version}\t${source:Package}\t${source:Version}\n' >"/keluaran/paket-$arsitektur.tsv"
 echo artemisos >/sistem/etc/hostname
 : >/sistem/etc/machine-id
-mkdir -p /sistem/home/pengguna/.config/lordos
-echo '{"schema":9,"theme":"artemis","language":"id","desktopChosen":true,"welcomeShown":true}' >/sistem/home/pengguna/.config/lordos/settings.json
-chroot /sistem chown -R pengguna:pengguna /home/pengguna
 cat >/sistem/etc/systemd/system/artemis.service <<'EOF'
 [Unit]
 Description=Desktop langsung ArtemisOS
@@ -92,9 +97,9 @@ mksquashfs /sistem /citra/live/filesystem.squashfs -comp zstd -noappend -no-prog
 cat >/citra/boot/grub/grub.cfg <<'EOF'
 set timeout=3
 set default=0
-menuentry 'ArtemisOS 0.2.1 Beta | Selat Senja' {
+menuentry 'ArtemisOS 0.3.0 Beta | Rinjani' {
   linux /live/linux boot=live components quiet console=tty0
   initrd /live/initrd
 }
 EOF
-grub-mkrescue -o "/keluaran/ArtemisOS-0.2.1-beta-$arsitektur.iso" /citra -- -volid ARTEMIS_LIVE
+grub-mkrescue -o "/keluaran/ArtemisOS-0.3.0-beta-$arsitektur.iso" /citra -- -volid ARTEMIS_LIVE

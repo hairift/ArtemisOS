@@ -68,7 +68,7 @@
   "vpn.edit": "편집…",
   "vpn.editTitle": "{name} 편집",
   "vpn.enable": "사용",
-  "vpn.enableHint": "{name}은(는) 선택 사항이며 설치되어 있지 않습니다. 사용하면 LordOS 패키지 엔진으로 무료 Debian 클라이언트({pkg})를 설치합니다. Cisco나 Fortinet의 소프트웨어는 설치되지 않습니다.",
+  "vpn.enableHint": "{name}은(는) 선택 사항이며 설치되어 있지 않습니다. 사용하면 ArtemisOS 패키지 엔진으로 무료 Debian 클라이언트({pkg})를 설치합니다. Cisco나 Fortinet의 소프트웨어는 설치되지 않습니다.",
   "vpn.enabled": "이제 {name}을(를) 사용할 수 있습니다.",
   "vpn.enabling": "사용 설정 중…",
   "vpn.error": "오류",

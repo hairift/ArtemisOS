@@ -49,7 +49,7 @@
   "lang.installed": {
     "other": "“{lang}”용 패키지 {count}개 설치됨"
   },
-  "lang.noDebianPackages": "“{lang}”용 Debian 패키지 없음: 지역과 LordOS 텍스트만 적용",
+  "lang.noDebianPackages": "“{lang}”용 Debian 패키지 없음: 지역과 ArtemisOS 텍스트만 적용",
   "lang.package": "패키지: {name}",
   "locale.generated": "지역 {name} 설치됨",
   "locale.systemSet": "시스템 지역: {name}",

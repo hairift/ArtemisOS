@@ -8,12 +8,12 @@
   "channelBeta": "Beta",
   "channelDev": "Kūrimo",
   "channelRc": "Laidos kandidatas",
-  "codeDevNote": "Kūrimo darinys: sistemos kodas nepasirašytas LordOS.",
+  "codeDevNote": "Kūrimo darinys: sistemos kodas nepasirašytas ArtemisOS.",
   "codeDevelopment": "Kūrimo darinys",
   "codeInvalid": "Pakeistas – neįkeltas",
   "codeLabel": "Sistemos kodas",
   "codeVerified": "Patikrinta",
-  "codeVerifiedNote": "Pasirašė LordOS · komponentų: {count}",
+  "codeVerifiedNote": "Pasirašė ArtemisOS · komponentų: {count}",
   "cpu": "Procesorius",
   "cpuUnknown": "Nežinomas",
   "cpuValue": {
@@ -22,7 +22,7 @@
     "other": "{cpu} · {count} branduolių"
   },
   "credits": "IP adreso šalis programoje „Stebėjimas“: DB-IP Lite Country, © db-ip.com, CC BY 4.0. Žemėlapis: Natural Earth (viešasis domenas). Orų miestai: GeoNames, © geonames.org, CC BY 4.0.",
-  "creditsAndroid": "LordOS Android atvaizdas sukurtas LineageOS ir Android Open Source Project pagrindu.",
+  "creditsAndroid": "ArtemisOS Android atvaizdas sukurtas LineageOS ir Android Open Source Project pagrindu.",
   "display": "Ekranas",
   "engine": "Sąsajos variklis",
   "host": "Kompiuteris",
@@ -48,5 +48,5 @@
   "versionChannel": "Versija {v} · {channel}",
   "case": "Korpusas",
   "caseArgonV5": "Argon ONE V5",
-  "trademarks": "Produktų pavadinimai ir logotipai yra atitinkamų savininkų prekių ženklai; LordOS nėra su jais susijusi ir jų nėra patvirtinta. Logotipai atsisiunčiami tik paprašius, iš kiekvieno savininko svetainės, ir rodomi tik šiame kompiuteryje."
+  "trademarks": "Produktų pavadinimai ir logotipai yra atitinkamų savininkų prekių ženklai; ArtemisOS nėra su jais susijusi ir jų nėra patvirtinta. Logotipai atsisiunčiami tik paprašius, iš kiekvieno savininko svetainės, ir rodomi tik šiame kompiuteryje."
 }

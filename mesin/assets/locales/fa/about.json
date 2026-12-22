@@ -8,12 +8,12 @@
   "channelBeta": "بتا",
   "channelDev": "توسعه",
   "channelRc": "نامزد انتشار",
-  "codeDevNote": "ساخت توسعه: کد سیستم توسط LordOS امضا نشده است.",
+  "codeDevNote": "ساخت توسعه: کد سیستم توسط ArtemisOS امضا نشده است.",
   "codeDevelopment": "ساخت توسعه",
   "codeInvalid": "تغییریافته — بارگیری نشد",
   "codeLabel": "کد سیستم",
   "codeVerified": "تأییدشده",
-  "codeVerifiedNote": "امضاشده توسط LordOS · {count} مؤلفه",
+  "codeVerifiedNote": "امضاشده توسط ArtemisOS · {count} مؤلفه",
   "cpu": "پردازنده",
   "cpuUnknown": "نامشخص",
   "cpuValue": {
@@ -21,7 +21,7 @@
     "other": "{cpu} · {count} هسته"
   },
   "credits": "تعیین کشور از روی IP در پایشگر: DB-IP Lite Country، © db-ip.com، CC BY 4.0. نقشه: Natural Earth (مالکیت عمومی). شهرهای آب‌وهوا: GeoNames، © geonames.org، CC BY 4.0.",
-  "creditsAndroid": "ایمیج Android در LordOS بر پایهٔ LineageOS و Android Open Source Project ساخته شده است.",
+  "creditsAndroid": "ایمیج Android در ArtemisOS بر پایهٔ LineageOS و Android Open Source Project ساخته شده است.",
   "display": "نمایشگر",
   "engine": "موتور رابط کاربری",
   "host": "رایانه",
@@ -46,5 +46,5 @@
   "versionChannel": "نسخهٔ {v} · {channel}",
   "case": "قاب",
   "caseArgonV5": "Argon ONE V5",
-  "trademarks": "نام‌ها و لوگوهای محصولات علامت‌های تجاری مالکان مربوطشان هستند؛ LordOS وابسته به آن‌ها نیست و مورد تأییدشان نیست. لوگوها فقط به درخواست شما، از سایت هر مالک، بارگیری و در این رایانه نمایش داده می‌شوند."
+  "trademarks": "نام‌ها و لوگوهای محصولات علامت‌های تجاری مالکان مربوطشان هستند؛ ArtemisOS وابسته به آن‌ها نیست و مورد تأییدشان نیست. لوگوها فقط به درخواست شما، از سایت هر مالک، بارگیری و در این رایانه نمایش داده می‌شوند."
 }

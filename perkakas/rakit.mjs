@@ -17,7 +17,7 @@ function sunting(nama,daftar){
   writeFileSync(tujuan+nama,teks)
 }
 const meta=JSON.parse(baca(tujuan+'theme.json'))
-Object.assign(meta,{name:'ArtemisOS',author:'hairift',organization:'ArtemisOS',description:'Selat Senja dengan pengatur waktu fokus dan ikon Pendar.',wallpaper:{id:'senja'}})
+Object.assign(meta,{name:'ArtemisOS',author:'hairift',organization:'ArtemisOS',description:'Rinjani, kalender mingguan dan siklus fokus bersama Nara.',wallpaper:{id:'rinjani'}})
 delete meta.email
 writeFileSync(tujuan+'theme.json',JSON.stringify(meta,null,2))
 const ikon=JSON.parse(baca('artemis/daftar.json'))
@@ -26,20 +26,22 @@ for(const nama of readdirSync('mesin/apps')){
 }
 sunting('index.jsx',[
  ["import { apps } from '@lordos/apps';",`import { apps as bawaan } from '@lordos/apps'
-import { Fokus } from './Fokus.jsx'
+import { Fokus, Agenda } from './Fokus.jsx'
 import daftar from './daftar.json'
 const gambar = nama => ({size: ukuran}) => <Image src={'assets/'+nama+'.png'} style={{width:ukuran,height:ukuran}}/>
 const apps = bawaan.map(aplikasi=>daftar.includes(aplikasi.id)?{...aplikasi,Icon:gambar(aplikasi.id)}:aplikasi)
 const Peluncur = gambar('peluncur')`],
- ['const MENU_H = 28','const MENU_H = 36'],
+ ['const MENU_H = 28','const MENU_H = 34'],
  ["['files', DOCK_LAUNCHER, 'terminal', 'calculator', 'settings', 'about']","[DOCK_LAUNCHER,'files','mail','calendar','notes','photos','player','terminal','store','settings']"],
  ['[...DOCK_ORDER, ...apps.filter((a) => a.dock && !DOCK_ORDER.includes(a.id)).map((a) => a.id)]','DOCK_ORDER'],
  ['Icon: LaunchpadIcon','Icon: Peluncur'],
  ['const desktopMenu = ({ x, y }) => [', `const [tampilFokus, tampilkanFokus] = useState(true)
+  const [tampilAgenda, tampilkanAgenda] = useState(true)
   const desktopMenu = ({ x, y }) => [
+    { label: tampilAgenda ? "Sembunyikan kalender" : "Tampilkan kalender", onClick: () => tampilkanAgenda(nilai => !nilai) },
     { label: tampilFokus ? "Sembunyikan waktu fokus" : "Tampilkan waktu fokus", onClick: () => tampilkanFokus(nilai => !nilai) },`],
- ['<WidgetDropTarget />','{!ga && <Fokus terlihat={tampilFokus} layar={main} />}<WidgetDropTarget />'],
- ['wallpaperIdFor(s, d)','wallpaperIdFor(s, d, "senja")']
+ ['<WidgetDropTarget />','{!ga && <Fokus terlihat={tampilFokus} layar={main} />}{!ga && <Agenda terlihat={tampilAgenda} layar={main} />}<WidgetDropTarget />'],
+ ['wallpaperIdFor(s, d)','wallpaperIdFor(s, d, "rinjani")']
 ])
 sunting('components/Launchpad.jsx',[
  ['rgba(10,10,16,0.35)','rgba(6,34,38,0.76)'],['rgba(18,18,24,0.94)','#0a262b'],
@@ -53,7 +55,7 @@ sunting('components/MenuBar.jsx',[
  ['"LordOS"','"ArtemisOS"'],["'LordOS'","'ArtemisOS'"]
 ])
 sunting('components/Dock.jsx',[
- ['GAP = 8, PAD = 9, MARGIN = 6','GAP = 12, PAD = 12, MARGIN = 14'],
+ ['GAP = 8, PAD = 9, MARGIN = 6','GAP = 10, PAD = 11, MARGIN = 16'],
  ['<TrashIcon size={sizes[i]} full={trashFull} />','<Image src={trashFull?"assets/penuh.png":"assets/sampah.png"} style={{width:sizes[i],height:sizes[i]}} />']
 ])
 sunting('components/Window.jsx',[

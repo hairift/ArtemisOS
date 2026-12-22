@@ -8,12 +8,12 @@
   "channelBeta": "Beta",
   "channelDev": "Development",
   "channelRc": "Release candidate",
-  "codeDevNote": "Development build: hindi naka-sign ng LordOS ang code ng system.",
+  "codeDevNote": "Development build: hindi naka-sign ng ArtemisOS ang code ng system.",
   "codeDevelopment": "Development build",
   "codeInvalid": "Binago — hindi na-load",
   "codeLabel": "Code ng system",
   "codeVerified": "Na-verify",
-  "codeVerifiedNote": "Naka-sign ng LordOS · {count} component",
+  "codeVerifiedNote": "Naka-sign ng ArtemisOS · {count} component",
   "cpu": "Processor",
   "cpuUnknown": "Hindi alam",
   "cpuValue": {
@@ -21,7 +21,7 @@
     "other": "{cpu} · {count} core"
   },
   "credits": "IP-to-country sa Monitor: DB-IP Lite Country, © db-ip.com, CC BY 4.0. Mapa: Natural Earth (public domain). Mga lungsod ng panahon: GeoNames, © geonames.org, CC BY 4.0.",
-  "creditsAndroid": "Ang Android image ng LordOS ay batay sa LineageOS at sa Android Open Source Project.",
+  "creditsAndroid": "Ang Android image ng ArtemisOS ay batay sa LineageOS at sa Android Open Source Project.",
   "display": "Display",
   "engine": "UI engine",
   "host": "Computer",
@@ -46,5 +46,5 @@
   "versionChannel": "Bersyon {v} · {channel}",
   "case": "Case",
   "caseArgonV5": "Argon ONE V5",
-  "trademarks": "Ang mga pangalan ng produkto at logo ay mga trademark ng kani-kanilang may-ari; ang LordOS ay hindi kaanib o ineendorso nila. Dina-download lang ang mga logo kapag hiniling, mula sa site ng bawat may-ari, at ipinapakita sa computer na ito."
+  "trademarks": "Ang mga pangalan ng produkto at logo ay mga trademark ng kani-kanilang may-ari; ang ArtemisOS ay hindi kaanib o ineendorso nila. Dina-download lang ang mga logo kapag hiniling, mula sa site ng bawat may-ari, at ipinapakita sa computer na ito."
 }

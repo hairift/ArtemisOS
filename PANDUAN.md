@@ -1,4 +1,4 @@
-# Panduan ArtemisOS 0.1.0-beta
+# Panduan ArtemisOS 0.3.0-beta
 
 ## Menyiapkan Linux
 
@@ -32,8 +32,19 @@ Sumber mesin tersedia di `mesin/` sejak klona pertama. Perintah perakitan memasa
 1. Tunggu sampai bilah atas dan ikon muncul. Jendela menyesuaikan ukuran layar saat dibuka. Klik di dalamnya untuk memberi fokus papan ketik.
 2. Buka peluncur empat kotak. Ketik nama aplikasi, tekan Enter untuk membuka atau Esc untuk menutup. Aplikasi tambahan yang terdeteksi bergantung pada komputer induk.
 3. Klik ikon Berkas untuk membuka Rumah. Folder Dokumen, Gambar, Musik, Unduhan dan Video disiapkan untuk sesi itu. Simpan pekerjaan penting di luar sesi uji.
-4. Klik Mulai pada Waktu fokus. Jeda mempertahankan sisa waktu. Atur ulang mengembalikan 25 menit. Saat selesai, pilih Ulangi untuk sesi baru. Penghitung tersembunyi pada layar di bawah 560 × 420 piksel.
-5. Tutup jendela pratinjau untuk mengakhiri kompositor. Profil sementara dibuang. Tindakan pada berkas di luar profil dapat tetap berlaku.
+4. Pilih **Mulai** untuk bekerja selama 25 menit. Pilih **Jeda** untuk berhenti sementara atau **Lanjut** untuk meneruskan. Saat sesi selesai, lihat pemberitahuan lalu pilih **Rehat 5 mnt**. Mulai sesi baru setelah rehat atau tekan **Atur ulang** untuk kembali ke 25 menit. Jumlah sesi selesai dihitung sejak desktop dibuka.
+5. Klik tanggal di kalender mingguan untuk membuka Kalender. Klik kanan area kosong untuk menampilkan atau menyembunyikan kedua widget secara terpisah. Penghitung yang disembunyikan tetap berjalan.
+6. Tutup jendela pratinjau untuk mengakhiri kompositor. Profil sementara dibuang. Tindakan pada berkas di luar profil dapat tetap berlaku.
+
+## Latar dan ikon
+
+Buka Pengaturan lalu pilih latar. Rinjani menampilkan hutan dan pegunungan, Orbit menampilkan planet bercincin, Arus memakai lipatan hijau laut, Rona memakai bukit merah muda dan Selat Senja tetap tersedia. Folder khusus memakai tanda pada bagian depan. Jika folder diberi label warna, warna pilihan pengguna mendapat prioritas.
+
+Untuk menggambar ulang aset, gunakan Node.js dengan pustaka `sharp` yang dapat dimuat melalui `require`. Jalankan `node perkakas/ikon.cjs` dan `node perkakas/lanskap.cjs` dari akar proyek. PNG dan JPEG siap pakai sudah disertakan.
+
+## Fastfetch
+
+Buka Terminal dan ketik `fastfetch`. Media langsung menyertakan program dan konfigurasi Nara. Pada pratinjau dalam jendela, pasang `fastfetch` di Linux induk terlebih dahulu, misalnya dengan `sudo apt install fastfetch` pada Debian 13. Profil sementara memakai konfigurasi sendiri. Jika konfigurasi pribadi di komputer induk lebih dahulu dimuat, jalankan dari akar paket dengan `fastfetch --config mesin/assets/fastfetch/config.jsonc`. Perlebar Terminal bila informasi perangkat terlipat ke baris berikutnya.
 
 ## Pengujian dan pengemasan
 

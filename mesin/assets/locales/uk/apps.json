@@ -1,5 +1,5 @@
 {
-  "about": "Про LordOS",
+  "about": "Про ArtemisOS",
   "appabout": "Про програму",
   "backup": "Резервні копії",
   "calculator": "Калькулятор",
@@ -15,8 +15,8 @@
   "fonts": "Шрифти",
   "forcequit": "Примусове завершення",
   "help": "Довідка",
-  "imager": "LordOS Imager",
-  "installer": "Встановлення LordOS",
+  "imager": "ArtemisOS Imager",
+  "installer": "Встановлення ArtemisOS",
   "logs": "Журнали",
   "machines": "Машини",
   "mail": "Пошта",
@@ -36,6 +36,6 @@
   "sysprobe": "Перевірка пісочниці",
   "terminal": "Термінал",
   "databases": "Бази даних",
-  "studio": "LordOS Studio",
+  "studio": "ArtemisOS Studio",
   "androidstart": "Застосунки Android"
 }

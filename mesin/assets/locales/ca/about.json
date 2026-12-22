@@ -8,12 +8,12 @@
   "channelBeta": "Beta",
   "channelDev": "Desenvolupament",
   "channelRc": "Versió candidata",
-  "codeDevNote": "Compilació de desenvolupament: el codi del sistema no està signat per LordOS.",
+  "codeDevNote": "Compilació de desenvolupament: el codi del sistema no està signat per ArtemisOS.",
   "codeDevelopment": "Compilació de desenvolupament",
   "codeInvalid": "Modificat — no s’ha carregat",
   "codeLabel": "Codi del sistema",
   "codeVerified": "Verificat",
-  "codeVerifiedNote": "Signat per LordOS · {count} components",
+  "codeVerifiedNote": "Signat per ArtemisOS · {count} components",
   "cpu": "Processador",
   "cpuUnknown": "Desconegut",
   "cpuValue": {
@@ -21,7 +21,7 @@
     "other": "{cpu} · {count} nuclis"
   },
   "credits": "IP a país al Monitor: DB-IP Lite Country, © db-ip.com, CC BY 4.0. Mapa: Natural Earth (domini públic). Ciutats del temps: GeoNames, © geonames.org, CC BY 4.0.",
-  "creditsAndroid": "La imatge d'Android de LordOS està basada en LineageOS i en l'Android Open Source Project.",
+  "creditsAndroid": "La imatge d'Android de ArtemisOS està basada en LineageOS i en l'Android Open Source Project.",
   "display": "Pantalla",
   "engine": "Motor de la interfície",
   "host": "Ordinador",
@@ -46,5 +46,5 @@
   "versionChannel": "Versió {v} · {channel}",
   "case": "Caixa",
   "caseArgonV5": "Argon ONE V5",
-  "trademarks": "Els noms i logotips de productes són marques dels seus respectius propietaris; LordOS no hi està afiliat ni compta amb el seu aval. Els logotips només es baixen si ho demanes, del lloc de cada propietari, i es mostren en aquest ordinador."
+  "trademarks": "Els noms i logotips de productes són marques dels seus respectius propietaris; ArtemisOS no hi està afiliat ni compta amb el seu aval. Els logotips només es baixen si ho demanes, del lloc de cada propietari, i es mostren en aquest ordinador."
 }

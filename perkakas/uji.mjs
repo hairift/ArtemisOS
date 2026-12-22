@@ -20,7 +20,7 @@ uji('Setelah tidur panjang, sesi selesai dan bisa diulang',()=>{
   periksa.equal(ubah(akhir,'alih',3000000).sisa,1500)
   periksa.equal(hitung(mulai,-10000),1500)
 })
-uji('Semua ikon Pendar ada, unik, dan berukuran 256 piksel',()=>{
+uji('Semua ikon Nara ada, unik, dan berukuran 256 piksel',()=>{
   const daftar=JSON.parse(readFileSync('artemis/daftar.json'))
   periksa.equal(daftar.length,new Set(daftar).size)
   for(const nama of daftar){

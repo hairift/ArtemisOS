@@ -8,13 +8,13 @@ export const FOLDER_KINDS = ['home', 'desktop', 'documents', 'downloads', 'music
 // [kind, XDG key, names used when user-dirs.dirs is missing (English, Spanish, Portuguese: the system's own languages)]
 export const XDG_DIRS = [
   ['desktop', 'DESKTOP', ['Desktop', 'Escritorio', 'Área de Trabalho']],
-  ['documents', 'DOCUMENTS', ['Documents', 'Documentos']],
-  ['downloads', 'DOWNLOAD', ['Downloads', 'Descargas', 'Transferências']],
-  ['pictures', 'PICTURES', ['Pictures', 'Imágenes', 'Imagens']],
-  ['music', 'MUSIC', ['Music', 'Música']],
-  ['videos', 'VIDEOS', ['Videos', 'Vídeos']],
-  ['templates', 'TEMPLATES', ['Templates', 'Plantillas', 'Modelos']],
-  ['public', 'PUBLICSHARE', ['Public', 'Público']],
+  ['documents', 'DOCUMENTS', ['Documents', 'Dokumen', 'Documentos']],
+  ['downloads', 'DOWNLOAD', ['Downloads', 'Unduhan', 'Descargas', 'Transferências']],
+  ['pictures', 'PICTURES', ['Pictures', 'Gambar', 'Imágenes', 'Imagens']],
+  ['music', 'MUSIC', ['Music', 'Musik', 'Música']],
+  ['videos', 'VIDEOS', ['Videos', 'Video', 'Vídeos']],
+  ['templates', 'TEMPLATES', ['Templates', 'Templat', 'Plantillas', 'Modelos']],
+  ['public', 'PUBLICSHARE', ['Public', 'Publik', 'Público']],
 ];
 // LordOS's own folders in the home folder (sdk/cloud.js, the Machines library, apps/notes/store.js)
 export const LORDOS_DIRS = [['cloud', 'Cloud'], ['machines', 'Machines'], ['notes', 'Notes']];

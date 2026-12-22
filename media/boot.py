@@ -42,7 +42,7 @@ with open(folder / (awalan+"qemu.log"), "w") as catatan:
             with Image.open(jalur) as layar:
                 layar.save(jalur.with_suffix(".png"))
                 contoh = layar.resize((100, 60))
-                # Latar Selat Senja memiliki langit hijau laut dan matahari kuning.
+                # Latar Rinjani memiliki langit hijau laut dan matahari kuning.
                 hijau = sum(b > r + 15 and g > r + 15 for r, g, b in contoh.getdata())
                 terang = sum(r > 225 and g > 175 and b < 220 for r, g, b in contoh.getdata())
                 print(urutan, layar.size, hijau, terang, flush=True)

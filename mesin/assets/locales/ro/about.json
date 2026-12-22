@@ -8,12 +8,12 @@
   "channelBeta": "Beta",
   "channelDev": "Dezvoltare",
   "channelRc": "Versiune candidată",
-  "codeDevNote": "Versiune de dezvoltare: codul sistemului nu este semnat de LordOS.",
+  "codeDevNote": "Versiune de dezvoltare: codul sistemului nu este semnat de ArtemisOS.",
   "codeDevelopment": "Versiune de dezvoltare",
   "codeInvalid": "Modificat – nu a fost încărcat",
   "codeLabel": "Codul sistemului",
   "codeVerified": "Verificat",
-  "codeVerifiedNote": "Semnat de LordOS · componente: {count}",
+  "codeVerifiedNote": "Semnat de ArtemisOS · componente: {count}",
   "cpu": "Procesor",
   "cpuUnknown": "Necunoscut",
   "cpuValue": {
@@ -22,7 +22,7 @@
     "other": "{cpu} · {count} de nuclee"
   },
   "credits": "IP-țară în Monitor: DB-IP Lite Country, © db-ip.com, CC BY 4.0. Hartă: Natural Earth (domeniu public). Orașele vremii: GeoNames, © geonames.org, CC BY 4.0.",
-  "creditsAndroid": "Imaginea Android a LordOS se bazează pe LineageOS și pe Android Open Source Project.",
+  "creditsAndroid": "Imaginea Android a ArtemisOS se bazează pe LineageOS și pe Android Open Source Project.",
   "display": "Afișaj",
   "engine": "Motorul interfeței",
   "host": "Computer",
@@ -48,5 +48,5 @@
   "versionChannel": "Versiunea {v} · {channel}",
   "case": "Carcasă",
   "caseArgonV5": "Argon ONE V5",
-  "trademarks": "Numele și siglele produselor sunt mărci ale proprietarilor lor respectivi; LordOS nu este afiliat cu aceștia și nici susținut de ei. Siglele se descarcă doar la cerere, de pe site-ul fiecărui proprietar, și se afișează pe acest computer."
+  "trademarks": "Numele și siglele produselor sunt mărci ale proprietarilor lor respectivi; ArtemisOS nu este afiliat cu aceștia și nici susținut de ei. Siglele se descarcă doar la cerere, de pe site-ul fiecărui proprietar, și se afișează pe acest computer."
 }

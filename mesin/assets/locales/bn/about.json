@@ -8,12 +8,12 @@
   "channelBeta": "বিটা",
   "channelDev": "ডেভেলপমেন্ট",
   "channelRc": "রিলিজ ক্যান্ডিডেট",
-  "codeDevNote": "ডেভেলপমেন্ট বিল্ড: সিস্টেম কোড LordOS দ্বারা স্বাক্ষরিত নয়।",
+  "codeDevNote": "ডেভেলপমেন্ট বিল্ড: সিস্টেম কোড ArtemisOS দ্বারা স্বাক্ষরিত নয়।",
   "codeDevelopment": "ডেভেলপমেন্ট বিল্ড",
   "codeInvalid": "পরিবর্তিত — লোড করা হয়নি",
   "codeLabel": "সিস্টেম কোড",
   "codeVerified": "যাচাইকৃত",
-  "codeVerifiedNote": "LordOS দ্বারা স্বাক্ষরিত · {count}টি উপাদান",
+  "codeVerifiedNote": "ArtemisOS দ্বারা স্বাক্ষরিত · {count}টি উপাদান",
   "cpu": "প্রসেসর",
   "cpuUnknown": "অজানা",
   "cpuValue": {
@@ -21,7 +21,7 @@
     "other": "{cpu} · {count}টি কোর"
   },
   "credits": "মনিটরে IP থেকে দেশ: DB-IP Lite Country, © db-ip.com, CC BY 4.0। মানচিত্র: Natural Earth (পাবলিক ডোমেইন)। আবহাওয়ার শহর: GeoNames, © geonames.org, CC BY 4.0।",
-  "creditsAndroid": "LordOS-এর Android ইমেজ LineageOS এবং Android Open Source Project-এর উপর ভিত্তি করে তৈরি।",
+  "creditsAndroid": "ArtemisOS-এর Android ইমেজ LineageOS এবং Android Open Source Project-এর উপর ভিত্তি করে তৈরি।",
   "display": "ডিসপ্লে",
   "engine": "UI ইঞ্জিন",
   "host": "কম্পিউটার",
@@ -46,5 +46,5 @@
   "versionChannel": "সংস্করণ {v} · {channel}",
   "case": "কেস",
   "caseArgonV5": "Argon ONE V5",
-  "trademarks": "পণ্যের নাম ও লোগো তাদের নিজ নিজ মালিকের ট্রেডমার্ক; LordOS তাদের সঙ্গে যুক্ত নয় এবং তাদের দ্বারা সমর্থিতও নয়। লোগো শুধু আপনি চাইলে, প্রতিটি মালিকের সাইট থেকে ডাউনলোড হয় এবং এই কম্পিউটারেই দেখানো হয়।"
+  "trademarks": "পণ্যের নাম ও লোগো তাদের নিজ নিজ মালিকের ট্রেডমার্ক; ArtemisOS তাদের সঙ্গে যুক্ত নয় এবং তাদের দ্বারা সমর্থিতও নয়। লোগো শুধু আপনি চাইলে, প্রতিটি মালিকের সাইট থেকে ডাউনলোড হয় এবং এই কম্পিউটারেই দেখানো হয়।"
 }

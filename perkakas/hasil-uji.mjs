@@ -18,7 +18,7 @@ uji('Identitas menu, aplikasi dan panduan sesuai edisi',()=>{
   periksa.equal(aplikasi.about,'Tentang ArtemisOS')
   periksa.equal(data('assets/locales/id/shell.json')['menu.about'],aplikasi.about)
   periksa.ok(data('assets/locales/id/help.json')['tour.open'].includes('ArtemisOS'))
-  periksa.equal(data('themes/artemis/theme.json').wallpaper.id,'senja')
+  periksa.equal(data('themes/artemis/theme.json').wallpaper.id,'rinjani')
 })
 
 uji('Setiap aplikasi bawaan memiliki ikon pada tema hasil rakitan',()=>{

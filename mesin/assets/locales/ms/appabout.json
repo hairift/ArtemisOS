@@ -1,9 +1,9 @@
 {
   "isolated": "Berjalan secara terasing, dalam prosesnya sendiri",
   "linux": "Apl Linux",
-  "lordos": "Apl LordOS",
+  "lordos": "Apl ArtemisOS",
   "package": "Apl dipasang (.lpk)",
-  "system": "Apl sistem — sebahagian daripada LordOS, disahkan bersamanya",
+  "system": "Apl sistem — sebahagian daripada ArtemisOS, disahkan bersamanya",
   "title": "Perihal {app}",
   "version": "Versi {v}"
 }

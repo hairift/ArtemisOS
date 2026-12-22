@@ -1,5 +1,5 @@
 {
-  "about": "Sobre o LordOS",
+  "about": "Sobre o ArtemisOS",
   "appabout": "Sobre o app",
   "backup": "Cópias de segurança",
   "calculator": "Calculadora",
@@ -15,8 +15,8 @@
   "fonts": "Tipografias",
   "forcequit": "Forçar saída",
   "help": "Ajuda",
-  "imager": "LordOS Imager",
-  "installer": "Instalar o LordOS",
+  "imager": "ArtemisOS Imager",
+  "installer": "Instalar o ArtemisOS",
   "logs": "Registros",
   "machines": "Máquinas",
   "mail": "Mail",
@@ -36,6 +36,6 @@
   "sysprobe": "Teste do isolamento",
   "terminal": "Terminal",
   "databases": "Bancos de dados",
-  "studio": "LordOS Studio",
+  "studio": "ArtemisOS Studio",
   "androidstart": "Apps de Android"
 }

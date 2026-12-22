@@ -1,5 +1,9 @@
 # Media langsung ArtemisOS
 
+## Edisi Rinjani 0.3.0-beta
+
+Di desktop, buka Terminal dan ketik `fastfetch` untuk melihat maskot Nara dan laporan perangkat. Paket DEB memasang konfigurasi global di `/etc/xdg/fastfetch/config.jsonc`. Konfigurasi pribadi dapat menggantikan tampilan ini.
+
 ## Memilih berkas
 
 Gunakan halaman [Rilis](https://github.com/hairift/ArtemisOS/releases) sebagai daftar berkas yang tersedia. Pilih berkas sesuai prosesor dan cara memulai komputer. Akhiran `beta` menandai edisi pengujian. Jangan gunakan untuk menyimpan data pribadi atau sebagai sistem kerja utama.
@@ -29,7 +33,7 @@ Siapkan 2 inti prosesor dan sedikitnya 3 GiB memori. Anda dapat menggunakan mesi
 
 ```bash
 qemu-system-x86_64 -m 3072 -smp 2 -vga virtio -nic none -boot d \
-  -cdrom ArtemisOS-0.2.1-beta-amd64.iso
+  -cdrom ArtemisOS-0.3.0-beta-amd64.iso
 ```
 
 Untuk OVA, gunakan menu impor mesin virtual pada aplikasi virtualisasi. Tinjau alokasi sumber daya dan nonaktifkan integrasi folder bersama selama uji coba. Untuk ARM64, gunakan QEMU AArch64 dengan mesin virt, UEFI, kartu virtio-gpu-pci dan papan ketik USB. Konfigurasi pengujian tersedia di [skrip boot](media/boot.py).

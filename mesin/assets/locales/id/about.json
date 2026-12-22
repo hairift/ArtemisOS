@@ -13,14 +13,14 @@
   "codeInvalid": "Diubah — tidak dimuat",
   "codeLabel": "Kode sistem",
   "codeVerified": "Terverifikasi",
-  "codeVerifiedNote": "Ditandatangani oleh LordOS · {count} komponen",
+  "codeVerifiedNote": "Tanda tangan mesin terverifikasi · {count} komponen",
   "cpu": "Prosesor",
   "cpuUnknown": "Tidak diketahui",
   "cpuValue": {
     "other": "{cpu} · {count} inti"
   },
-  "credits": "ArtemisOS oleh hairift. Mesin desktop LordOS oleh iPERFEX dan kontributor. Kode utama menggunakan lisensi MIT.",
-  "creditsAndroid": "Image Android LordOS didasarkan pada LineageOS dan Android Open Source Project.",
+  "credits": "ArtemisOS oleh hairift. Mesin desktop oleh iPERFEX dan kontributor. Kode utama menggunakan lisensi MIT.",
+  "creditsAndroid": "Image Android ArtemisOS didasarkan pada LineageOS dan Android Open Source Project.",
   "display": "Layar",
   "engine": "Mesin UI",
   "host": "Komputer",
@@ -44,5 +44,5 @@
   "versionChannel": "Versi {v} · {channel}",
   "case": "Casing",
   "caseArgonV5": "Argon ONE V5",
-  "trademarks": "Nama produk dan logo adalah merek dagang dari pemiliknya masing-masing; LordOS tidak berafiliasi dengan maupun didukung oleh mereka. Logo hanya diunduh atas permintaan, dari situs tiap pemilik, dan ditampilkan di komputer ini."
+  "trademarks": "Nama produk dan logo adalah merek dagang dari pemiliknya masing-masing; ArtemisOS tidak berafiliasi dengan maupun didukung oleh mereka. Logo hanya diunduh atas permintaan, dari situs tiap pemilik, dan ditampilkan di komputer ini."
 }

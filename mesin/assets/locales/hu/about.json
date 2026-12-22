@@ -8,12 +8,12 @@
   "channelBeta": "Béta",
   "channelDev": "Fejlesztői",
   "channelRc": "Kiadásra jelölt",
-  "codeDevNote": "Fejlesztői build: a rendszerkódot nem a LordOS írta alá.",
+  "codeDevNote": "Fejlesztői build: a rendszerkódot nem a ArtemisOS írta alá.",
   "codeDevelopment": "Fejlesztői build",
   "codeInvalid": "Módosítva – nincs betöltve",
   "codeLabel": "Rendszerkód",
   "codeVerified": "Ellenőrizve",
-  "codeVerifiedNote": "A LordOS aláírásával · {count} összetevő",
+  "codeVerifiedNote": "A ArtemisOS aláírásával · {count} összetevő",
   "cpu": "Processzor",
   "cpuUnknown": "Ismeretlen",
   "cpuValue": {
@@ -21,7 +21,7 @@
     "other": "{cpu} · {count} mag"
   },
   "credits": "IP-cím–ország hozzárendelés a Figyelőben: DB-IP Lite Country, © db-ip.com, CC BY 4.0. Térkép: Natural Earth (közkincs). Időjárás-városok: GeoNames, © geonames.org, CC BY 4.0.",
-  "creditsAndroid": "A LordOS Android-képfájlja a LineageOS-en és az Android Open Source Projecten alapul.",
+  "creditsAndroid": "A ArtemisOS Android-képfájlja a LineageOS-en és az Android Open Source Projecten alapul.",
   "display": "Kijelző",
   "engine": "Felületmotor",
   "host": "Számítógép",
@@ -46,5 +46,5 @@
   "versionChannel": "{v} verzió · {channel}",
   "case": "Ház",
   "caseArgonV5": "Argon ONE V5",
-  "trademarks": "A terméknevek és logók a megfelelő tulajdonosaik védjegyei; a LordOS nem áll kapcsolatban velük, és ők nem hagyták jóvá. A logók csak kérésre töltődnek le, az egyes tulajdonosok webhelyéről, és csak ezen a számítógépen jelennek meg."
+  "trademarks": "A terméknevek és logók a megfelelő tulajdonosaik védjegyei; a ArtemisOS nem áll kapcsolatban velük, és ők nem hagyták jóvá. A logók csak kérésre töltődnek le, az egyes tulajdonosok webhelyéről, és csak ezen a számítógépen jelennek meg."
 }

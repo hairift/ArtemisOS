@@ -15,8 +15,8 @@
   "fonts": "Fon",
   "forcequit": "Paksa Keluar",
   "help": "Bantuan",
-  "imager": "LordOS Imager",
-  "installer": "Instal LordOS",
+  "imager": "ArtemisOS Imager",
+  "installer": "Instal ArtemisOS",
   "logs": "Log",
   "machines": "Mesin Virtual",
   "mail": "Mail",
@@ -36,6 +36,6 @@
   "sysprobe": "Uji Sandbox",
   "terminal": "Terminal",
   "databases": "Basis Data",
-  "studio": "LordOS Studio",
+  "studio": "ArtemisOS Studio",
   "androidstart": "Aplikasi Android"
 }

@@ -8,19 +8,19 @@
   "channelBeta": "Beta 版",
   "channelDev": "開發版",
   "channelRc": "候選發行版",
-  "codeDevNote": "開發版本：系統程式碼未經 LordOS 簽署。",
+  "codeDevNote": "開發版本：系統程式碼未經 ArtemisOS 簽署。",
   "codeDevelopment": "開發版本",
   "codeInvalid": "已修改 — 未載入",
   "codeLabel": "系統程式碼",
   "codeVerified": "已驗證",
-  "codeVerifiedNote": "由 LordOS 簽署 · {count} 個元件",
+  "codeVerifiedNote": "由 ArtemisOS 簽署 · {count} 個元件",
   "cpu": "處理器",
   "cpuUnknown": "不明",
   "cpuValue": {
     "other": "{cpu} · {count} 核心"
   },
   "credits": "「監視器」中的 IP 對應國家/地區資料：DB-IP Lite Country，© db-ip.com，CC BY 4.0。地圖：Natural Earth（公有領域）。 天氣城市：GeoNames，© geonames.org，CC BY 4.0。",
-  "creditsAndroid": "LordOS 的 Android 映像以 LineageOS 和 Android Open Source Project 為基礎。",
+  "creditsAndroid": "ArtemisOS 的 Android 映像以 LineageOS 和 Android Open Source Project 為基礎。",
   "display": "顯示器",
   "engine": "介面引擎",
   "host": "電腦",
@@ -44,5 +44,5 @@
   "versionChannel": "版本 {v} · {channel}",
   "case": "機殼",
   "caseArgonV5": "Argon ONE V5",
-  "trademarks": "產品名稱與標誌為其各自擁有者的商標；LordOS 與它們沒有關聯，也未獲得其背書。標誌僅在要求時從各擁有者的網站下載，且只在這台電腦上顯示。"
+  "trademarks": "產品名稱與標誌為其各自擁有者的商標；ArtemisOS 與它們沒有關聯，也未獲得其背書。標誌僅在要求時從各擁有者的網站下載，且只在這台電腦上顯示。"
 }
