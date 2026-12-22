@@ -79,7 +79,7 @@ python3 perkakas/pratinjau.py --jendela
 | **Arus** | **Rona** |
 | ![Arus](artemis/assets/arus-mini.jpg) | ![Rona](artemis/assets/rona-mini.jpg) |
 
-Keempat latar baru beresolusi 3840 × 2160. Selat Senja dan koleksi bawaan tanpa merek lama juga tersedia di Pengaturan.
+Galeri memuat 28 pilihan bawaan. Empat latar baru beresolusi 3840 × 2160 melengkapi Selat Senja dan 23 latar dari koleksi mesin.
 
 ## Kenalan dengan Nara
 
@@ -114,6 +114,6 @@ Buka **Bantuan** di bilah menu. Ada 46 artikel tentang penggunaan desktop, aplik
 
 ## Cakupan rilis
 
-ArtemisOS 0.3.0-beta menggunakan kompositor Wayland, SDK dan aplikasi dari [mesin hulu yang tercatat di atribusi](LISENSI.md). Seluruh sumber mesin disertakan dalam repositori. Satu klona sudah mencakup [kompositor C](mesin/server/src), [aplikasi](mesin/apps), [SDK](mesin/sdk), [lingkungan eksekusi](mesin/runtime), [tema](mesin/themes), [perkakas](mesin/tools) dan [pengujian mesin](mesin/server/tests). Identitas pihak ketiga, penamaan internal serta sebagian teks dan tampilan aplikasi hulu tetap dipertahankan. Media langsung menjalankan sesi desktop minimal. Pemasangan permanen, integrasi semua layanan, dan kompatibilitas perangkat fisik belum diverifikasi.
+ArtemisOS 0.3.0-beta menggunakan kompositor Wayland, SDK dan aplikasi dari [mesin hulu yang tercatat di atribusi](LISENSI.md). Sumber mesin mencakup 40 aplikasi bawaan. Media menyertakan [delapan program pendamping](MEDIA.md#komponen-desktop), termasuk layanan kalender lokal. Satu klona sudah mencakup [kompositor C](mesin/server/src), [aplikasi](mesin/apps), [SDK](mesin/sdk), [lingkungan eksekusi](mesin/runtime), [tema](mesin/themes), [perkakas](mesin/tools) dan [pengujian mesin](mesin/server/tests). Identitas pihak ketiga, penamaan internal serta sebagian teks dan tampilan aplikasi hulu tetap dipertahankan. Media langsung menjalankan sesi desktop minimal. Pemasangan permanen, integrasi semua layanan, dan kompatibilitas perangkat fisik belum diverifikasi.
 
 Laporkan masalah di [pelacak masalah](https://github.com/hairift/ArtemisOS/issues) dengan versi Linux, langkah reproduksi, hasil yang diharapkan dan hasil aktual. Hapus informasi pribadi dari log dan gambar.

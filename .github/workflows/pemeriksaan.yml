@@ -16,7 +16,7 @@ jobs:
       - run: node perkakas/rakit.mjs
       - run: node mesin/tools/code-manifest.mjs --check
       - run: node perkakas/regresi.mjs
-      - run: node --test perkakas/hasil-uji.mjs
+      - run: node --test perkakas/hasil-uji.mjs perkakas/widget-uji.mjs
       - name: Uji pencarian dan maskot Bantuan
         working-directory: mesin/server
         run: node tests/menubar_test.mjs help_skin_scene.mjs
@@ -27,4 +27,5 @@ jobs:
           bash -n media/bangun.sh
           bash -n media/pi.sh
           bash -n perkakas/paket.sh
+          bash -n perkakas/pendamping.sh
           python3 -m py_compile media/*.py perkakas/*.py

@@ -45,3 +45,43 @@ uji('Empat ilustrasi Nara tersedia sebagai PNG transparan',()=>{
     periksa.ok(tampilan.includes("'"+nama+"'"))
   }
 })
+
+uji('Nama aplikasi dan bantuan Indonesia menggunakan identitas ArtemisOS',()=>{
+  for(const nama of readdirSync('mesin/assets/locales/id').filter(n=>n.endsWith('.json'))){
+    for(const teks of Object.values(data('assets/locales/id/'+nama))){
+      periksa.doesNotMatch(String(teks),/\bLord[- ]?OS\b/,nama)
+    }
+  }
+  periksa.doesNotMatch(baca('themes/artemis/bantuan.json'),/\bLord[- ]?OS\b/)
+})
+
+uji('Semua jenis folder memiliki PNG dan pemetaan Indonesia yang sesuai',async()=>{
+  const {folderKindMap,FOLDER_KINDS}=await import('../mesin/sdk/folderkinds.js')
+  const nama={Dokumen:'documents',Unduhan:'downloads',Gambar:'pictures',Musik:'music',Video:'videos',Templat:'templates',Publik:'public'}
+  const peta=folderKindMap('/rumah','',new Set(Object.keys(nama)))
+  for(const [folder,jenis] of Object.entries(nama))periksa.equal(peta.get('/rumah/'+folder),jenis)
+  for(const jenis of [...FOLDER_KINDS,'biasa']){
+    const gambar=readFileSync('mesin/assets/map/'+jenis+'.png')
+    periksa.equal(gambar.readUInt32BE(16),256)
+    periksa.equal(gambar.readUInt32BE(20),256)
+  }
+})
+
+uji('Konfigurasi Fastfetch memuat Nara dan ASCII selebar paling banyak 38 kolom',()=>{
+  const {logo,modules:bagian}=data('assets/fastfetch/config.jsonc')
+  periksa.equal(logo.type,'data')
+  const baris=logo.source.replace(/\$\d/g,'').split('\n')
+  periksa.ok(baris.length>=15)
+  for(const teks of baris)periksa.match(teks,/^[ -~]{1,38}$/)
+  periksa.match(bagian[0].format,/ArtemisOS.*Nara/)
+  for(const jenis of ['cpu','memory','disk'])periksa.ok(bagian.some(b=>b.type===jenis))
+})
+
+uji('Seluruh latar edisi Rinjani memiliki gambar utama dan miniatur',()=>{
+  for(const nama of ['rinjani','arus','orbit','rona']){
+    for(const akhiran of ['.jpg','-mini.jpg']){
+      const gambar=readFileSync('mesin/themes/artemis/assets/'+nama+akhiran)
+      periksa.equal(gambar.readUInt16BE(0),0xffd8)
+    }
+  }
+})

@@ -54,7 +54,7 @@ Buka Terminal dan ketik `fastfetch`. Media langsung menyertakan program dan konf
 Jalankan dari akar klona setelah perakitan. Perintah tangkapan layar memakai profil sementara tanpa pembesaran ikon. Ia merekam layar 1600 × 900, mengeklik Mulai lalu membuka Berkas. Periksa gambar secara visual karena posisi ikon dapat berubah mengikuti aplikasi sistem.
 
 ```bash
-node --test perkakas/uji.mjs perkakas/hasil-uji.mjs
+node --test perkakas/uji.mjs perkakas/hasil-uji.mjs perkakas/widget-uji.mjs
 node perkakas/regresi.mjs
 node mesin/tools/code-manifest.mjs --check
 HASIL=/tmp/artemis-gambar python3 perkakas/pratinjau.py
@@ -66,6 +66,10 @@ Rangkaian regresi menjalankan 21 kelompok uji mesin, antara lain penataan jendel
 
 Paket dan SHA256SUMS-pratinjau akan berada di `hasil`. Untuk membuat ulang aset, pasang `sharp` dengan `npm install --no-save --package-lock=false sharp`, kemudian jalankan `node perkakas/senja.cjs` dan `node perkakas/ikon.cjs` dari akar proyek. Rakit ulang setelah mengganti aset.
 
+### Cakupan pengujian
+
+Uji widget memajukan jam simulasi untuk memeriksa jeda, dua sesi kerja, satu rehat, jumlah notifikasi dan pergantian tahun. Uji aset memeriksa nama aplikasi, gambar folder, konfigurasi Fastfetch dan pasangan latar dengan gambar mini. Pemeriksaan visual tetap diperlukan untuk memastikan ukuran teks, kontras dan posisi tombol pada layar sebenarnya.
+
 ## Pemecahan masalah
 
 | Gejala | Tindakan |
@@ -74,6 +78,7 @@ Paket dan SHA256SUMS-pratinjau akan berada di `hasil`. Untuk membuat ulang aset,
 | Tk tidak menemukan layar | Periksa DISPLAY dan jalankan di dalam sesi grafis. Tanpa layar, gunakan perintah HASIL. |
 | XML Wayland tidak ditemukan | Periksa versi wayland-protocols dan lokasi direktori dengan pkg-config. |
 | Peluncur atau aplikasi lambat | Pratinjau menyalin tampilan CPU sekitar setiap 80 milidetik. Tutup aplikasi yang berat. |
+| Kalender menampilkan pesan layanan tidak tersedia | Pastikan `rakit_pendamping mesin` berhasil setelah memuat `perkakas/pendamping.sh`. Pada paket pratinjau, periksa dependensi dengan `ldd mesin/server/build/lord-maild`. |
 | Fitur jaringan, mesin virtual atau perangkat tidak tersedia | Sesi jendela tidak menyiapkan daemon sistem, perangkat khusus atau integrasi distribusi lengkap. |
 | Pengaturan hilang setelah ditutup | Setiap sesi memakai direktori sementara yang baru. |
 

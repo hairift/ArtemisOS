@@ -17,6 +17,23 @@ Gunakan halaman [Rilis](https://github.com/hairift/ArtemisOS/releases) sebagai d
 | DEB | Komponen desktop untuk Debian 13 sesuai arsitektur yang tertera. Tidak mengatur sesi masuk, layanan sistem atau pemuat awal. |
 | TSV | Daftar nama dan versi paket biner beserta paket sumbernya, dipisahkan oleh tab. |
 
+## Komponen desktop
+
+Paket DEB dan pratinjau menyertakan delapan program pendamping. Kompositor menjalankannya sesuai kebutuhan. Perakitan dilakukan melalui [daftar program dan dependensi](perkakas/pendamping.sh).
+
+| Nama internal | Kegunaan |
+| --- | --- |
+| `maild` | Kalender lokal, surat, kontak dan pengingat |
+| `vault` | Penyimpanan kata sandi |
+| `fetch` | Permintaan data untuk fitur daring |
+| `doc` | Pembacaan dokumen dan arsip |
+| `media` | Pemrosesan gambar, audio dan video |
+| `stream` | Pemutaran aliran media jaringan |
+| `clean` | Analisis berkas untuk Pembersih |
+| `oauthcb` | Penerimaan balasan masuk akun OAuth |
+
+Kehadiran program tidak menjamin setiap perangkat, penyedia akun atau layanan jaringan didukung. Gunakan profil percobaan tanpa data penting.
+
 ## Memeriksa unduhan
 
 Unduh berkas media dan daftar SHA256SUMS untuk arsitektur yang sama. Jalankan perintah berikut di folder unduhan. Ganti akhiran sesuai arsitektur yang dipilih.
@@ -53,4 +70,4 @@ Alur [Media langsung](.github/workflows/media.yml) berjalan secara manual dari G
 
 Gunakan pelaksana sekali pakai untuk kompilasi media. Kontainer memakai hak istimewa untuk memasang sistem berkas sementara. Jalankan hanya dari sumber yang telah diperiksa. Paket Debian mengikuti repositori saat perakitan sehingga hasil berbeda waktu dapat memiliki versi berbeda. Periksa TSV untuk mengetahui versi yang digunakan.
 
-Uji QEMU menyimpan gambar layar dan memeriksa keberadaan warna latar. Uji OVA membandingkan isi VMDK dengan ISO lalu mencoba memulai cakram tersebut melalui QEMU. Pemeriksaan citra Pi memeriksa komponen awal, sistem berkas dan tabel partisi. Verifikasi pada perangkat fisik tetap diperlukan.
+Uji QEMU menyimpan gambar layar dan memeriksa keberadaan warna latar. Pada ISO AMD64, pengujian juga membuka pencarian dengan Super + Spasi, menjalankan Terminal, mengetik `fastfetch` dan menyimpan hasil untuk pemeriksaan visual. Uji OVA membandingkan isi VMDK dengan ISO lalu mencoba memulai cakram tersebut melalui QEMU. Pemeriksaan citra Pi memeriksa komponen awal, sistem berkas dan tabel partisi. Verifikasi pada perangkat fisik tetap diperlukan.
