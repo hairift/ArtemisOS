@@ -17,7 +17,7 @@ Kode kompositor tersedia langsung di [mesin/server/src/main.c](mesin/server/src/
 <details>
 <summary>Isi direktori mesin pada versi 0.3.1-beta</summary>
 
-Direktori ini memuat 10.941 berkas termasuk pengujian, aset, pustaka dan dokumentasi. Jalankan `node perkakas/inventaris.mjs` untuk menghitung ulang dari indeks Git.
+Direktori ini memuat 10.942 berkas termasuk pengujian, aset, pustaka dan dokumentasi. Jalankan `node perkakas/inventaris.mjs` untuk menghitung ulang dari indeks Git.
 
 | Jenis berkas | Jumlah | Contoh |
 | --- | ---: | --- |
@@ -83,7 +83,7 @@ Galeri memuat 28 pilihan bawaan. Empat latar baru beresolusi 3840 × 2160 meleng
 
 ## Kenalan dengan Nara
 
-Ketik `fastfetch` di Terminal media langsung untuk melihat Nara dalam seni ASCII bersama informasi sistem. Untuk pratinjau di dalam jendela, ikuti [panduan Fastfetch](PANDUAN.md#fastfetch).
+ASCII Nara berukuran 35 kolom × 16 baris. [Gambar asli](mesin/assets/fastfetch/nara.txt) dan [konfigurasi Fastfetch](mesin/assets/fastfetch/config.jsonc) tersedia terpisah. Ketik `fastfetch` di Terminal media langsung untuk melihat Nara dalam seni ASCII bersama informasi sistem. Untuk pratinjau di dalam jendela, ikuti [panduan Fastfetch](PANDUAN.md#fastfetch).
 
 
 <p align="center">
@@ -105,14 +105,14 @@ Buka **Bantuan** di bilah menu. Ada 46 artikel tentang penggunaan desktop, aplik
 
 ![Pencarian dan daftar topik dalam aplikasi Bantuan](panduan/bantuan.png)
 
-## Hasil pengujian 0.3.0-beta
+## Hasil pengujian 0.3.1-beta
 
 | Media | Pemeriksaan |
 | --- | --- |
-| [ISO AMD64 dan OVA](https://github.com/hairift/ArtemisOS/actions/runs/51004954922) | Boot ISO dan cakram VMDK di QEMU hingga [desktop](panduan/langsung.png). Isi VMDK dibandingkan dengan ISO. Fastfetch dijalankan di Terminal ISO. |
-| [ISO ARM64](https://github.com/hairift/ArtemisOS/actions/runs/51004947155) | Boot UEFI hingga [desktop ARM64](panduan/arm64.png) di QEMU. |
-| [Raspberry Pi 5](https://github.com/hairift/ArtemisOS/actions/runs/51004962362) | Pemeriksaan berkas awal, partisi, FAT dan ext4. Belum diuji di papan fisik. |
-| [Pratinjau Linux](https://github.com/hairift/ArtemisOS/actions/runs/51004970147) | Ekstraksi, pemeriksaan SHA-256 dan pembukaan jendela uji di Debian 13. |
+| [ISO AMD64 dan OVA](https://github.com/hairift/ArtemisOS/actions/runs/51047489656) | Boot ISO dan cakram VMDK di QEMU hingga [desktop](panduan/langsung.png). Isi VMDK dibandingkan dengan ISO. Fastfetch dijalankan di Terminal ISO. |
+| [ISO ARM64](https://github.com/hairift/ArtemisOS/actions/runs/51047481539) | Boot UEFI hingga [desktop ARM64](panduan/arm64.png) di QEMU. |
+| [Raspberry Pi 5](https://github.com/hairift/ArtemisOS/actions/runs/51047497534) | Pemeriksaan berkas awal, partisi, FAT dan ext4. Belum diuji di papan fisik. |
+| [Pratinjau Linux](https://github.com/hairift/ArtemisOS/actions/workflows/pratinjau.yml) | Ekstraksi, pemeriksaan SHA-256 dan pembukaan jendela uji di Debian 13. |
 
 ## Cakupan rilis
 
