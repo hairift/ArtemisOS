@@ -1,6 +1,7 @@
 #!/bin/bash
 # Jalankan dari akar proyek setelah kompilasi Linux.
 set -euo pipefail
+source perkakas/pendamping.sh
 nama=ArtemisOS-0.3.0-beta-linux-amd64
 [ "$(uname -m)" = x86_64 ]
 mkdir -p hasil
@@ -17,6 +18,7 @@ cp -r README.md MEDIA.md PANDUAN.md LISENSI.md LICENSE panduan perkakas artemis 
   cp -r server/{src,protocols,mk,Makefile} "$tujuan/mesin/server/"
   cp -r themes/artemis "$tujuan/mesin/themes/"
   strip -o "$tujuan/mesin/server/build/lord-server-test" server/build/lord-server-test
+  salin_pendamping "$tujuan/mesin/server/build"
   for pustaka in react react-reconciler scheduler; do
     cp "node_modules/$pustaka/LICENSE" "$tujuan/mesin/pemberitahuan/$pustaka.txt"
   done

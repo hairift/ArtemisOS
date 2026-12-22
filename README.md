@@ -67,6 +67,8 @@ python3 perkakas/pratinjau.py --jendela
 
 ![Pengelola Berkas dari sesi uji ArtemisOS](panduan/berkas.png)
 
+![Kalender lokal yang dibuka dari widget mingguan](panduan/kalender.png)
+
 ## Galeri edisi Rinjani
 
 ![Ikon aplikasi, sistem dan folder](panduan/ikon.png)

@@ -10,15 +10,18 @@ case "$arsitektur" in
   arm64) grub="grub-efi-arm64-bin" ;;
   *) exit 2 ;;
 esac
+source /pendamping.sh
 apt-get update -qq
-apt-get install -y --no-install-recommends build-essential pkg-config libxkbcommon-dev libwayland-dev libwayland-bin wayland-protocols libcrypt-dev libxcb1-dev ca-certificates debootstrap squashfs-tools xorriso grub-common $grub mtools dosfstools python3 xz-utils
+apt-get install -y "${pustaka[@]}" --no-install-recommends build-essential pkg-config libxkbcommon-dev libwayland-dev libwayland-bin wayland-protocols libcrypt-dev libxcb1-dev ca-certificates debootstrap squashfs-tools xorriso grub-common $grub mtools dosfstools python3 xz-utils
 cd /mesin
 make -s -C server SESSIOND=0 -j3 build/lord-server
+rakit_pendamping .
 versi=0.3.0~beta1
 tujuan=/paket/usr/lib/artemisos
 mkdir -p "$tujuan"/{themes,bin} /paket/DEBIAN /paket/usr/share/doc/artemisos
 strip -o "$tujuan/bin/lord-server" server/build/lord-server
 install -Dm644 assets/fastfetch/config.jsonc /paket/etc/xdg/fastfetch/config.jsonc
+salin_pendamping "$tujuan/bin"
 cp -r assets code-manifest.json code-manifest.d "$tujuan/"
 cp -r themes/artemis "$tujuan/themes/"
 cp /lisensi /paket/usr/share/doc/artemisos/copyright
@@ -32,7 +35,7 @@ Package: artemisos
 Version: $versi
 Architecture: $arsitektur
 Maintainer: hairift <241956281+hairift@users.noreply.github.com>
-Depends: libc6 (>= 2.41), libwayland-server0, libwayland-client0, libxkbcommon0, xkb-data, libcrypt1, fastfetch
+Depends: libc6 (>= 2.41), libwayland-server0, libwayland-client0, libxkbcommon0, xkb-data, libcrypt1, fastfetch, libssl3t64, ca-certificates, libpoppler-glib8t64, libarchive13t64, libcairo2, libfreetype6, libfontconfig1, poppler-data, libavcodec61, libavformat61, libavutil59, libswscale8, libswresample5, libva2, libva-drm2
 Description: Desktop ArtemisOS dengan tema Rinjani
  Kompositor dan aplikasi untuk sesi langsung ArtemisOS.
 EOF
@@ -46,6 +49,7 @@ chroot /sistem bash -ec "
 echo 'deb https://deb.debian.org/debian trixie main' >/etc/apt/sources.list
 apt-get update -qq
 apt-get install --no-install-recommends -y systemd-sysv dbus-user-session udev /tmp/desktop.deb live-boot live-boot-initramfs-tools busybox zstd linux-image-$arsitektur initramfs-tools fonts-dejavu-core xwayland iproute2 ca-certificates
+for biner in /usr/lib/artemisos/bin/*; do ldd \$biner > /tmp/pustaka; if grep -F 'not found' /tmp/pustaka; then exit 1; fi; done
 useradd -m -s /bin/bash pengguna
 passwd -l root
 update-initramfs -u -k all

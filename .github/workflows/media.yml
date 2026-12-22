@@ -22,7 +22,7 @@ jobs:
       - name: Kompilasi di Debian 13
         run: |
           mkdir keluaran
-          docker run --rm --privileged -e SASARAN=${{ inputs.sasaran }} -v "$PWD/LICENSE:/lisensi:ro" -v "$PWD/mesin:/mesin" -v "$PWD/media:/media:ro" -v "$PWD/keluaran:/keluaran" debian:trixie bash /media/bangun.sh
+          docker run --rm --privileged -e SASARAN=${{ inputs.sasaran }} -v "$PWD/perkakas/pendamping.sh:/pendamping.sh:ro" -v "$PWD/LICENSE:/lisensi:ro" -v "$PWD/mesin:/mesin" -v "$PWD/media:/media:ro" -v "$PWD/keluaran:/keluaran" debian:trixie bash /media/bangun.sh
       - name: Uji boot di QEMU
         if: inputs.sasaran != 'pi5'
         run: |

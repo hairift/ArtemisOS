@@ -6,7 +6,7 @@ Siapkan Linux AMD64 dengan X11 atau XWayland, termasuk WSL2 dengan WSLg. Periksa
 
 ```bash
 sudo apt update
-sudo apt install python3 python3-pil python3-tk libwayland-client0 libwayland-server0 libxkbcommon0 xkb-data
+sudo apt install python3 python3-pil python3-tk libwayland-client0 libwayland-server0 libxkbcommon0 xkb-data libssl3t64 libpoppler-glib8t64 libarchive13t64 libavcodec61 libavformat61 libavutil59 libswscale8 libswresample5 libva2 libva-drm2 fastfetch
 ```
 
 Ikuti [petunjuk unduhan](README.md) untuk memakai paket siap uji. Hentikan proses jika pemeriksaan SHA256SUMS-pratinjau gagal. Nilai SHA-256 membantu mendeteksi kerusakan unduhan. Rilis beta ini belum memiliki tanda tangan digital.
@@ -21,7 +21,10 @@ git clone https://github.com/hairift/ArtemisOS.git
 cd ArtemisOS
 node --version
 node perkakas/rakit.mjs
-make -C mesin/server -j4 build/lord-server-test
+source perkakas/pendamping.sh
+sudo apt install "${pustaka[@]}"
+make -C mesin/server SESSIOND=0 -j4 build/lord-server-test
+rakit_pendamping mesin
 python3 perkakas/pratinjau.py --jendela
 ```
 

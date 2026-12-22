@@ -15,9 +15,11 @@ jobs:
         run: |
           docker run --rm -v "$PWD:/proyek" -w /proyek debian:trixie bash -ec '
             export DEBIAN_FRONTEND=noninteractive
+            source perkakas/pendamping.sh
             apt-get update -qq
-            apt-get install -y --no-install-recommends build-essential pkg-config libxkbcommon-dev libwayland-dev libwayland-bin wayland-protocols libcrypt-dev libxcb1-dev python3 python3-pil python3-tk xkb-data xvfb xauth
+            apt-get install -y "${pustaka[@]}" --no-install-recommends build-essential pkg-config libxkbcommon-dev libwayland-dev libwayland-bin wayland-protocols libcrypt-dev libxcb1-dev python3 python3-pil python3-tk xkb-data xvfb xauth
             make -s -C mesin/server SESSIOND=0 -j3 build/lord-server-test
+            rakit_pendamping mesin
             bash perkakas/paket.sh
             cd hasil
             sha256sum -c SHA256SUMS-pratinjau
